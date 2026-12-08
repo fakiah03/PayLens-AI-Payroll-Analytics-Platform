@@ -1,0 +1,48 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: paylens-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-paylens}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-paylens_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-paylens_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - paylens_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U paylens -d paylens_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: paylens-backend
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-paylens}:${POSTGRES_PASSWORD:-paylens_dev_password}@db:5432/${POSTGRES_DB:-paylens_db}
+      CORS_ORIGINS: http://localhost:5173,http://localhost:3000
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: paylens-frontend
+    environment:
+      VITE_API_BASE_URL: http://localhost:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  paylens_pgdata:

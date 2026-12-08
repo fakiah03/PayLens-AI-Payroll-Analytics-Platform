@@ -1,0 +1,501 @@
+employee_code,full_name,email,department_code,job_title,employment_type,joining_date,basic_salary,allowances,status,bank_account_masked,tax_ref_masked
+EMP-1001,Dayang Razak,dayang.razak.emp-1001@paylens-demo.my,ENG,Engineering Manager,Full-Time,2024-10-11,7750.00,500.00,Active,****-****-9935,SG-****2424
+EMP-1002,Darren Gopal,darren.gopal.emp-1002@paylens-demo.my,ENG,QA Engineer,Full-Time,2020-09-04,6050.00,500.00,Active,****-****-4257,SG-****9928
+EMP-1003,Kavitha Ng,kavitha.ng.emp-1003@paylens-demo.my,ENG,Backend Engineer,Full-Time,2024-07-21,7800.00,200.00,Active,****-****-5552,SG-****3547
+EMP-1004,Intan Krishnan,intan.krishnan.emp-1004@paylens-demo.my,ENG,Tech Lead,Full-Time,2022-06-27,8750.00,800.00,Active,****-****-1711,SG-****8527
+EMP-1005,Ramesh Razak,ramesh.razak.emp-1005@paylens-demo.my,ENG,Engineering Manager,Executive,2022-04-15,15450.00,650.00,Active,****-****-2139,SG-****1750
+EMP-1006,Firdaus Ng,firdaus.ng.emp-1006@paylens-demo.my,ENG,Frontend Engineer,Contract,2025-03-18,12200.00,500.00,Active,****-****-6977,SG-****3664
+EMP-1007,Siew Mei Nair,siew.mei.nair.emp-1007@paylens-demo.my,ENG,Senior Software Engineer,Full-Time,2024-06-04,7700.00,300.00,Active,****-****-3677,SG-****8573
+EMP-1008,Boon Kiat Goh,boon.kiat.goh.emp-1008@paylens-demo.my,ENG,Tech Lead,Executive,2022-09-15,16850.00,500.00,Active,****-****-1916,SG-****4752
+EMP-1009,Nurul Subramaniam,nurul.subramaniam.emp-1009@paylens-demo.my,ENG,Frontend Engineer,Full-Time,2023-12-17,5800.00,800.00,Active,****-****-8517,SG-****3340
+EMP-1010,Jia Hui Aziz,jia.hui.aziz.emp-1010@paylens-demo.my,ENG,Frontend Engineer,Full-Time,2021-07-16,10400.00,650.00,Active,****-****-6930,SG-****4593
+EMP-1011,Zainab Mansor,zainab.mansor.emp-1011@paylens-demo.my,ENG,Tech Lead,Full-Time,2024-08-17,12250.00,300.00,Active,****-****-7916,SG-****2040
+EMP-1012,Boon Kiat Muniandy,boon.kiat.muniandy.emp-1012@paylens-demo.my,ENG,Software Engineer,Full-Time,2026-03-19,9550.00,650.00,Active,****-****-9797,SG-****5371
+EMP-1013,Taufik Krishnan,taufik.krishnan.emp-1013@paylens-demo.my,ENG,Engineering Manager,Full-Time,2026-04-22,9250.00,1200.00,Active,****-****-5315,SG-****9201
+EMP-1014,Yasmin Lim,yasmin.lim.emp-1014@paylens-demo.my,ENG,Senior Software Engineer,Full-Time,2020-08-25,6200.00,650.00,Active,****-****-7126,SG-****3646
+EMP-1015,Ramesh Bakar,ramesh.bakar.emp-1015@paylens-demo.my,ENG,Tech Lead,Part-Time,2025-02-01,3800.00,100.00,Active,****-****-6038,SG-****4923
+EMP-1016,Siti Chong,siti.chong.emp-1016@paylens-demo.my,ENG,Tech Lead,Contract,2020-11-22,11900.00,300.00,Active,****-****-9727,SG-****3060
+EMP-1017,Zainab Kamaruddin,zainab.kamaruddin.emp-1017@paylens-demo.my,ENG,Tech Lead,Executive,2023-12-20,14250.00,1000.00,Active,****-****-4295,SG-****6107
+EMP-1018,Priya Pillai,priya.pillai.emp-1018@paylens-demo.my,ENG,Backend Engineer,Full-Time,2023-07-25,10000.00,300.00,Active,****-****-1344,SG-****4770
+EMP-1019,Darren Ng,darren.ng.emp-1019@paylens-demo.my,ENG,Software Engineer,Full-Time,2023-10-11,11800.00,200.00,Active,****-****-6413,SG-****2160
+EMP-1020,Suresh Chong,suresh.chong.emp-1020@paylens-demo.my,ENG,Frontend Engineer,Full-Time,2021-01-15,9700.00,400.00,Active,****-****-7669,SG-****4119
+EMP-1021,Amir Othman,amir.othman.emp-1021@paylens-demo.my,ENG,Software Engineer,Full-Time,2021-02-08,8500.00,1000.00,Active,****-****-2612,SG-****1993
+EMP-1022,Priya Krishnan,priya.krishnan.emp-1022@paylens-demo.my,ENG,Senior Software Engineer,Contract,2024-03-17,5300.00,500.00,Active,****-****-7912,SG-****4006
+EMP-1023,Mei Ling Rao,mei.ling.rao.emp-1023@paylens-demo.my,ENG,QA Engineer,Full-Time,2025-03-30,13800.00,1200.00,Active,****-****-1241,SG-****2528
+EMP-1024,Yasmin Chong,yasmin.chong.emp-1024@paylens-demo.my,ENG,Senior Software Engineer,Full-Time,2021-11-05,9700.00,500.00,Active,****-****-7209,SG-****1035
+EMP-1025,Boon Kiat Ong,boon.kiat.ong.emp-1025@paylens-demo.my,ENG,Backend Engineer,Part-Time,2020-11-19,4100.00,150.00,Active,****-****-4566,SG-****1958
+EMP-1026,Darren Hamid,darren.hamid.emp-1026@paylens-demo.my,ENG,Tech Lead,Full-Time,2020-12-30,8100.00,200.00,Active,****-****-9701,SG-****3579
+EMP-1027,Siti Mansor,siti.mansor.emp-1027@paylens-demo.my,ENG,QA Engineer,Full-Time,2023-09-15,6950.00,300.00,Active,****-****-5033,SG-****1651
+EMP-1028,Kelvin Yusof,kelvin.yusof.emp-1028@paylens-demo.my,ENG,Engineering Manager,Full-Time,2023-06-02,10650.00,800.00,Active,****-****-6147,SG-****4910
+EMP-1029,Jia Hui Rajendran,jia.hui.rajendran.emp-1029@paylens-demo.my,ENG,Software Engineer,Full-Time,2022-10-18,11200.00,1200.00,Active,****-****-1152,SG-****8508
+EMP-1030,Kelvin Yap,kelvin.yap.emp-1030@paylens-demo.my,ENG,Senior Backend Engineer,Executive,2020-09-01,13750.00,500.00,Active,****-****-2127,SG-****5002
+EMP-1031,Siew Mei Teoh,siew.mei.teoh.emp-1031@paylens-demo.my,ENG,Engineering Manager,Full-Time,2020-05-30,12950.00,650.00,Archived,****-****-2697,SG-****3200
+EMP-1032,Jia Hui Razak,jia.hui.razak.emp-1032@paylens-demo.my,ENG,Engineering Manager,Part-Time,2023-03-08,4000.00,150.00,Active,****-****-6617,SG-****4335
+EMP-1033,Hidayah Ong,hidayah.ong.emp-1033@paylens-demo.my,ENG,Tech Lead,Full-Time,2025-04-22,7550.00,200.00,Active,****-****-5533,SG-****1722
+EMP-1034,Ahmad Krishnan,ahmad.krishnan.emp-1034@paylens-demo.my,ENG,QA Engineer,Contract,2024-07-13,9450.00,650.00,Active,****-****-8007,SG-****1158
+EMP-1035,Hafiz Ibrahim,hafiz.ibrahim.emp-1035@paylens-demo.my,ENG,Senior QA Engineer,Executive,2025-12-09,17150.00,400.00,Active,****-****-3426,SG-****8041
+EMP-1036,Zainab Ismail,zainab.ismail.emp-1036@paylens-demo.my,ENG,Senior Software Engineer,Full-Time,2022-05-01,13550.00,200.00,Active,****-****-2684,SG-****6794
+EMP-1037,Taufik Chew,taufik.chew.emp-1037@paylens-demo.my,ENG,Tech Lead,Part-Time,2024-07-09,3500.00,100.00,Active,****-****-3900,SG-****7755
+EMP-1038,Muhammad Lim,muhammad.lim.emp-1038@paylens-demo.my,ENG,Tech Lead,Full-Time,2023-07-24,8300.00,1000.00,Active,****-****-2771,SG-****7267
+EMP-1039,Nurul Kamaruddin,nurul.kamaruddin.emp-1039@paylens-demo.my,ENG,Tech Lead,Full-Time,2022-06-03,12800.00,1200.00,Active,****-****-4728,SG-****4652
+EMP-1040,Muhammad Lee,muhammad.lee.emp-1040@paylens-demo.my,ENG,QA Engineer,Full-Time,2023-03-19,7800.00,300.00,Active,****-****-7548,SG-****9785
+EMP-1041,Pei Shan Rahman,pei.shan.rahman.emp-1041@paylens-demo.my,ENG,Backend Engineer,Full-Time,2023-05-14,14200.00,400.00,Archived,****-****-6139,SG-****8149
+EMP-1042,Grace Mansor,grace.mansor.emp-1042@paylens-demo.my,ENG,Frontend Engineer,Full-Time,2023-06-27,13550.00,500.00,Active,****-****-1027,SG-****9518
+EMP-1043,Ramesh Lee,ramesh.lee.emp-1043@paylens-demo.my,ENG,Software Engineer,Full-Time,2022-10-28,5850.00,800.00,Active,****-****-5920,SG-****9308
+EMP-1044,Xin Yi Selvam,xin.yi.selvam.emp-1044@paylens-demo.my,ENG,Frontend Engineer,Full-Time,2024-03-11,11700.00,400.00,Active,****-****-3851,SG-****5930
+EMP-1045,Priya Chew,priya.chew.emp-1045@paylens-demo.my,ENG,QA Engineer,Contract,2021-07-10,6800.00,500.00,Active,****-****-6279,SG-****8618
+EMP-1046,Deepak Maniam,deepak.maniam.emp-1046@paylens-demo.my,ENG,Engineering Manager,Full-Time,2025-05-23,9950.00,400.00,Active,****-****-6491,SG-****2530
+EMP-1047,Yasmin Chong,yasmin.chong.emp-1047@paylens-demo.my,ENG,Frontend Engineer,Full-Time,2024-09-09,7300.00,500.00,On Leave,****-****-2193,SG-****8461
+EMP-1048,Kavitha Yap,kavitha.yap.emp-1048@paylens-demo.my,ENG,Engineering Manager,Full-Time,2021-11-11,11700.00,1200.00,Active,****-****-1090,SG-****2746
+EMP-1049,Taufik Gopal,taufik.gopal.emp-1049@paylens-demo.my,ENG,Tech Lead,Full-Time,2025-10-12,12700.00,1200.00,Active,****-****-2988,SG-****8478
+EMP-1050,Zainab Rao,zainab.rao.emp-1050@paylens-demo.my,ENG,Engineering Manager,Full-Time,2021-05-19,14400.00,800.00,Active,****-****-9270,SG-****7991
+EMP-1051,Daniel Maniam,daniel.maniam.emp-1051@paylens-demo.my,ENG,Tech Lead,Part-Time,2023-06-09,4000.00,150.00,Active,****-****-5543,SG-****9540
+EMP-1052,Ananya Chong,ananya.chong.emp-1052@paylens-demo.my,ENG,Backend Engineer,Full-Time,2023-09-18,5900.00,650.00,Active,****-****-9849,SG-****2320
+EMP-1053,Zainab Zulkifli,zainab.zulkifli.emp-1053@paylens-demo.my,ENG,Backend Engineer,Full-Time,2025-08-15,11650.00,500.00,Active,****-****-9890,SG-****8633
+EMP-1054,Kavitha Hassan,kavitha.hassan.emp-1054@paylens-demo.my,ENG,Backend Engineer,Full-Time,2022-01-28,9100.00,200.00,Active,****-****-5892,SG-****7389
+EMP-1055,Kavitha Hamid,kavitha.hamid.emp-1055@paylens-demo.my,ENG,Frontend Engineer,Contract,2020-11-13,8750.00,500.00,Active,****-****-8956,SG-****1475
+EMP-1056,Boon Kiat Krishnan,boon.kiat.krishnan.emp-1056@paylens-demo.my,ENG,QA Engineer,Full-Time,2021-02-06,12600.00,400.00,Active,****-****-9751,SG-****1441
+EMP-1057,Priya Koh,priya.koh.emp-1057@paylens-demo.my,ENG,Senior Software Engineer,Full-Time,2024-10-27,5450.00,1000.00,Active,****-****-1823,SG-****5262
+EMP-1058,Boon Kiat Subramaniam,boon.kiat.subramaniam.emp-1058@paylens-demo.my,ENG,Tech Lead,Full-Time,2023-03-23,8250.00,1000.00,Active,****-****-7906,SG-****5133
+EMP-1059,Farah Kamaruddin,farah.kamaruddin.emp-1059@paylens-demo.my,ENG,Tech Lead,Full-Time,2023-10-30,10200.00,800.00,Active,****-****-1659,SG-****1508
+EMP-1060,Wei Ming Lee,wei.ming.lee.emp-1060@paylens-demo.my,ENG,Software Engineer,Contract,2024-12-04,9350.00,500.00,Active,****-****-4571,SG-****8619
+EMP-1061,Liyana Ong,liyana.ong.emp-1061@paylens-demo.my,ENG,Software Engineer,Contract,2024-07-04,5750.00,300.00,Active,****-****-1420,SG-****6111
+EMP-1062,Michelle Muniandy,michelle.muniandy.emp-1062@paylens-demo.my,ENG,Tech Lead,Full-Time,2023-08-15,11850.00,300.00,Active,****-****-5941,SG-****2983
+EMP-1063,Michelle Ismail,michelle.ismail.emp-1063@paylens-demo.my,ENG,Backend Engineer,Full-Time,2025-07-27,9200.00,800.00,Active,****-****-1207,SG-****7882
+EMP-1064,Ananya Othman,ananya.othman.emp-1064@paylens-demo.my,ENG,Engineering Manager,Full-Time,2024-08-17,8550.00,1200.00,Active,****-****-9548,SG-****5425
+EMP-1065,Kelvin Hamid,kelvin.hamid.emp-1065@paylens-demo.my,ENG,Tech Lead,Contract,2022-09-23,8100.00,650.00,Active,****-****-2419,SG-****5569
+EMP-1066,Deepak Chong,deepak.chong.emp-1066@paylens-demo.my,ENG,Senior Software Engineer,Contract,2022-07-28,8900.00,1000.00,Archived,****-****-8988,SG-****4475
+EMP-1067,Jun Jie Ong,jun.jie.ong.emp-1067@paylens-demo.my,ENG,Senior Software Engineer,Full-Time,2026-03-25,13400.00,650.00,Active,****-****-2402,SG-****4954
+EMP-1068,Nabila Selvam,nabila.selvam.emp-1068@paylens-demo.my,ENG,Software Engineer,Full-Time,2020-11-02,12250.00,1200.00,Active,****-****-2524,SG-****5820
+EMP-1069,Danish Rajendran,danish.rajendran.emp-1069@paylens-demo.my,ENG,Backend Engineer,Full-Time,2021-01-13,8050.00,800.00,Active,****-****-7971,SG-****6419
+EMP-1070,Jun Jie Rao,jun.jie.rao.emp-1070@paylens-demo.my,ENG,Engineering Manager,Full-Time,2024-03-08,7550.00,300.00,Active,****-****-9779,SG-****4033
+EMP-1071,Khairul Wong,khairul.wong.emp-1071@paylens-demo.my,ENG,Backend Engineer,Full-Time,2025-03-20,7750.00,650.00,Active,****-****-4727,SG-****6912
+EMP-1072,Nadia Liew,nadia.liew.emp-1072@paylens-demo.my,ENG,QA Engineer,Full-Time,2025-10-31,10150.00,650.00,Active,****-****-5786,SG-****3068
+EMP-1073,Dayang Salleh,dayang.salleh.emp-1073@paylens-demo.my,ENG,Backend Engineer,Full-Time,2021-01-29,5300.00,650.00,Active,****-****-4020,SG-****1841
+EMP-1074,Jia Hui Kamaruddin,jia.hui.kamaruddin.emp-1074@paylens-demo.my,ENG,Engineering Manager,Full-Time,2025-07-06,5800.00,1200.00,Active,****-****-1878,SG-****3485
+EMP-1075,Izzat Yap,izzat.yap.emp-1075@paylens-demo.my,ENG,Senior Frontend Engineer,Executive,2025-01-05,13800.00,500.00,Active,****-****-4697,SG-****9561
+EMP-1076,Boon Kiat Maniam,boon.kiat.maniam.emp-1076@paylens-demo.my,ENG,Engineering Manager,Part-Time,2025-09-01,3300.00,150.00,Active,****-****-2625,SG-****4404
+EMP-1077,Dayang Wong,dayang.wong.emp-1077@paylens-demo.my,ENG,Senior Software Engineer,Full-Time,2024-05-24,5950.00,500.00,Active,****-****-1043,SG-****7693
+EMP-1078,Deepak Sim,deepak.sim.emp-1078@paylens-demo.my,ENG,Frontend Engineer,Full-Time,2023-03-04,5500.00,650.00,Active,****-****-2166,SG-****4824
+EMP-1079,Jia Hui Koh,jia.hui.koh.emp-1079@paylens-demo.my,ENG,Engineering Manager,Full-Time,2025-01-20,13900.00,1000.00,Active,****-****-3441,SG-****5352
+EMP-1080,Izzat Ibrahim,izzat.ibrahim.emp-1080@paylens-demo.my,ENG,Engineering Manager,Full-Time,2021-06-02,12550.00,650.00,Active,****-****-5982,SG-****7594
+EMP-1081,Mei Ling Mansor,mei.ling.mansor.emp-1081@paylens-demo.my,ENG,QA Engineer,Full-Time,2021-07-01,9250.00,200.00,Active,****-****-5102,SG-****1423
+EMP-1082,Farah Ng,farah.ng.emp-1082@paylens-demo.my,ENG,Tech Lead,Executive,2023-04-28,17950.00,200.00,Active,****-****-3870,SG-****8708
+EMP-1083,Meera Maniam,meera.maniam.emp-1083@paylens-demo.my,ENG,Frontend Engineer,Part-Time,2020-10-29,3150.00,200.00,Active,****-****-6700,SG-****7690
+EMP-1084,Pei Shan Subramaniam,pei.shan.subramaniam.emp-1084@paylens-demo.my,ENG,Backend Engineer,Full-Time,2021-09-22,13200.00,800.00,Active,****-****-7561,SG-****1601
+EMP-1085,Shalini Yusof,shalini.yusof.emp-1085@paylens-demo.my,ENG,Software Engineer,Full-Time,2020-07-28,8200.00,1000.00,Active,****-****-9889,SG-****8569
+EMP-1086,Kavitha Hassan,kavitha.hassan.emp-1086@paylens-demo.my,ENG,Senior Software Engineer,Full-Time,2021-05-21,8550.00,1200.00,Active,****-****-5375,SG-****9998
+EMP-1087,Zainab Teoh,zainab.teoh.emp-1087@paylens-demo.my,ENG,QA Engineer,Full-Time,2026-01-07,11700.00,300.00,Active,****-****-4920,SG-****3594
+EMP-1088,Xin Yi Chew,xin.yi.chew.emp-1088@paylens-demo.my,ENG,Software Engineer,Full-Time,2025-01-26,9000.00,500.00,Active,****-****-3522,SG-****9165
+EMP-1089,Hakim Teoh,hakim.teoh.emp-1089@paylens-demo.my,ENG,QA Engineer,Full-Time,2021-01-17,7750.00,1200.00,Active,****-****-3369,SG-****7284
+EMP-1090,Khairul Sim,khairul.sim.emp-1090@paylens-demo.my,ENG,Tech Lead,Full-Time,2023-03-31,13400.00,300.00,Active,****-****-7798,SG-****6568
+EMP-1091,Suresh Goh,suresh.goh.emp-1091@paylens-demo.my,ENG,Frontend Engineer,Contract,2020-11-07,6650.00,650.00,Active,****-****-9824,SG-****8935
+EMP-1092,Jun Jie Krishnan,jun.jie.krishnan.emp-1092@paylens-demo.my,ENG,Engineering Manager,Full-Time,2022-09-25,10250.00,1200.00,Active,****-****-4912,SG-****7274
+EMP-1093,Danish Selvam,danish.selvam.emp-1093@paylens-demo.my,ENG,Tech Lead,Full-Time,2022-01-05,12150.00,1000.00,Active,****-****-3492,SG-****9115
+EMP-1094,Nurul Aziz,nurul.aziz.emp-1094@paylens-demo.my,ENG,Frontend Engineer,Full-Time,2021-05-28,10700.00,300.00,Active,****-****-1251,SG-****3361
+EMP-1095,Kavitha Zulkifli,kavitha.zulkifli.emp-1095@paylens-demo.my,ENG,Frontend Engineer,Full-Time,2022-07-19,12450.00,650.00,Active,****-****-2315,SG-****6383
+EMP-1096,Hidayah Hamid,hidayah.hamid.emp-1096@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2020-04-10,4400.00,1200.00,On Leave,****-****-5708,SG-****4727
+EMP-1097,Rizal Yusof,rizal.yusof.emp-1097@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2021-05-14,3300.00,300.00,Active,****-****-1474,SG-****1753
+EMP-1098,Zhi Hao Hassan,zhi.hao.hassan.emp-1098@paylens-demo.my,OPS,Warehouse Supervisor,Full-Time,2023-08-09,4650.00,400.00,Active,****-****-3950,SG-****3785
+EMP-1099,Nadia Yusof,nadia.yusof.emp-1099@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2020-10-05,4700.00,500.00,Active,****-****-4804,SG-****8555
+EMP-1100,Dayang Ong,dayang.ong.emp-1100@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2023-02-12,6150.00,1200.00,Active,****-****-2210,SG-****8237
+EMP-1101,Jun Jie Koh,jun.jie.koh.emp-1101@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2021-03-21,7600.00,650.00,Active,****-****-7302,SG-****8916
+EMP-1102,Amir Chong,amir.chong.emp-1102@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2023-01-12,4600.00,650.00,Archived,****-****-1132,SG-****1803
+EMP-1103,Grace Salleh,grace.salleh.emp-1103@paylens-demo.my,OPS,Logistics Coordinator,Contract,2022-05-23,6200.00,500.00,Active,****-****-5106,SG-****3240
+EMP-1104,Dayang Othman,dayang.othman.emp-1104@paylens-demo.my,OPS,Operations Manager,Part-Time,2025-12-20,2100.00,150.00,Active,****-****-3153,SG-****2476
+EMP-1105,Kok Wai Subramaniam,kok.wai.subramaniam.emp-1105@paylens-demo.my,OPS,Supply Chain Analyst,Contract,2020-04-17,3150.00,400.00,Active,****-****-9697,SG-****9221
+EMP-1106,Mei Ling Tan,mei.ling.tan.emp-1106@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2023-01-13,6900.00,1200.00,Active,****-****-2886,SG-****8673
+EMP-1107,Aisyah Zulkifli,aisyah.zulkifli.emp-1107@paylens-demo.my,OPS,Operations Lead,Contract,2022-03-29,3350.00,1000.00,Active,****-****-1228,SG-****5332
+EMP-1108,Ramesh Razak,ramesh.razak.emp-1108@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2022-01-26,6150.00,650.00,Active,****-****-2775,SG-****4830
+EMP-1109,Vikram Rahman,vikram.rahman.emp-1109@paylens-demo.my,OPS,Operations Manager,Full-Time,2023-11-11,7500.00,800.00,Active,****-****-8606,SG-****5951
+EMP-1110,Awang Selvam,awang.selvam.emp-1110@paylens-demo.my,OPS,Operations Executive,Full-Time,2022-12-06,3050.00,200.00,Active,****-****-2592,SG-****4846
+EMP-1111,Ramesh Aziz,ramesh.aziz.emp-1111@paylens-demo.my,OPS,Operations Manager,Full-Time,2024-08-11,4650.00,1000.00,Active,****-****-2622,SG-****9017
+EMP-1112,Kelvin Selvam,kelvin.selvam.emp-1112@paylens-demo.my,OPS,Logistics Coordinator,Part-Time,2021-05-15,1750.00,100.00,Active,****-****-6942,SG-****2627
+EMP-1113,Hidayah Pillai,hidayah.pillai.emp-1113@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2025-08-30,7700.00,800.00,Active,****-****-3001,SG-****8450
+EMP-1114,Farah Wong,farah.wong.emp-1114@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2025-10-10,5800.00,200.00,Active,****-****-3063,SG-****4362
+EMP-1115,Aisyah Chew,aisyah.chew.emp-1115@paylens-demo.my,OPS,Warehouse Supervisor,Full-Time,2022-08-29,3900.00,500.00,Active,****-****-1046,SG-****5542
+EMP-1116,Izzat Aziz,izzat.aziz.emp-1116@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2026-01-20,6800.00,300.00,Active,****-****-4898,SG-****6304
+EMP-1117,Muhammad Lim,muhammad.lim.emp-1117@paylens-demo.my,OPS,Operations Executive,Full-Time,2020-06-11,3450.00,1000.00,Active,****-****-8802,SG-****8344
+EMP-1118,Taufik Pillai,taufik.pillai.emp-1118@paylens-demo.my,OPS,Operations Manager,Full-Time,2025-11-09,3350.00,500.00,Active,****-****-9543,SG-****5941
+EMP-1119,Shalini Rahman,shalini.rahman.emp-1119@paylens-demo.my,OPS,Operations Lead,Full-Time,2021-07-24,5200.00,1000.00,Active,****-****-8267,SG-****2204
+EMP-1120,Farah Subramaniam,farah.subramaniam.emp-1120@paylens-demo.my,OPS,Warehouse Supervisor,Full-Time,2022-09-12,3150.00,650.00,Active,****-****-9692,SG-****5831
+EMP-1121,Shalini Mansor,shalini.mansor.emp-1121@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2023-12-07,3300.00,300.00,Active,****-****-7779,SG-****6553
+EMP-1122,Shalini Rajendran,shalini.rajendran.emp-1122@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2022-11-02,3300.00,1000.00,Active,****-****-3500,SG-****8770
+EMP-1123,Aisyah Yusof,aisyah.yusof.emp-1123@paylens-demo.my,OPS,Warehouse Supervisor,Contract,2022-03-01,2800.00,300.00,Active,****-****-1982,SG-****6400
+EMP-1124,Firdaus Razak,firdaus.razak.emp-1124@paylens-demo.my,OPS,Warehouse Supervisor,Full-Time,2025-10-07,7150.00,1000.00,Active,****-****-6119,SG-****6761
+EMP-1125,Amir Yap,amir.yap.emp-1125@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2023-10-30,3550.00,1200.00,Active,****-****-7022,SG-****2882
+EMP-1126,Yasmin Goh,yasmin.goh.emp-1126@paylens-demo.my,OPS,Operations Manager,Full-Time,2023-05-06,6850.00,200.00,Archived,****-****-6062,SG-****6567
+EMP-1127,Jun Jie Abdullah,jun.jie.abdullah.emp-1127@paylens-demo.my,OPS,Operations Manager,Full-Time,2025-07-24,3500.00,1000.00,Active,****-****-1502,SG-****2503
+EMP-1128,Rizal Bakar,rizal.bakar.emp-1128@paylens-demo.my,OPS,Operations Manager,Full-Time,2024-07-30,4900.00,800.00,Active,****-****-6314,SG-****2391
+EMP-1129,Siti Zulkifli,siti.zulkifli.emp-1129@paylens-demo.my,OPS,Operations Lead,Full-Time,2023-04-17,5900.00,300.00,Active,****-****-8957,SG-****8242
+EMP-1130,Kavitha Goh,kavitha.goh.emp-1130@paylens-demo.my,OPS,Operations Manager,Full-Time,2021-07-10,5350.00,800.00,Active,****-****-8972,SG-****9633
+EMP-1131,Firdaus Liew,firdaus.liew.emp-1131@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2026-04-04,4800.00,200.00,Active,****-****-3248,SG-****5186
+EMP-1132,Kok Wai Subramaniam,kok.wai.subramaniam.emp-1132@paylens-demo.my,OPS,Warehouse Supervisor,Full-Time,2024-05-16,5300.00,1000.00,Active,****-****-4770,SG-****9196
+EMP-1133,Daniel Nair,daniel.nair.emp-1133@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2021-06-14,7100.00,200.00,On Leave,****-****-8033,SG-****7626
+EMP-1134,Hakim Selvam,hakim.selvam.emp-1134@paylens-demo.my,OPS,Warehouse Supervisor,Full-Time,2024-06-01,4850.00,800.00,Active,****-****-8538,SG-****6928
+EMP-1135,Farah Gopal,farah.gopal.emp-1135@paylens-demo.my,OPS,Supply Chain Analyst,Contract,2020-06-19,3400.00,1000.00,Active,****-****-6562,SG-****4630
+EMP-1136,Pei Shan Tan,pei.shan.tan.emp-1136@paylens-demo.my,OPS,Operations Manager,Full-Time,2022-06-04,5950.00,500.00,Active,****-****-3419,SG-****4871
+EMP-1137,Amir Zulkifli,amir.zulkifli.emp-1137@paylens-demo.my,OPS,Operations Manager,Full-Time,2025-07-01,3650.00,400.00,Active,****-****-9095,SG-****8601
+EMP-1138,Yasmin Yap,yasmin.yap.emp-1138@paylens-demo.my,OPS,Operations Executive,Contract,2022-10-19,4300.00,800.00,Active,****-****-8682,SG-****8245
+EMP-1139,Dayang Liew,dayang.liew.emp-1139@paylens-demo.my,OPS,Operations Lead,Contract,2020-08-26,4900.00,800.00,Active,****-****-8404,SG-****1616
+EMP-1140,Siti Pillai,siti.pillai.emp-1140@paylens-demo.my,OPS,Warehouse Supervisor,Contract,2020-08-28,2700.00,300.00,Active,****-****-1672,SG-****8368
+EMP-1141,Michelle Lee,michelle.lee.emp-1141@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2025-08-25,5200.00,400.00,Active,****-****-2381,SG-****9266
+EMP-1142,Awang Lim,awang.lim.emp-1142@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2020-06-19,6350.00,1200.00,Active,****-****-6962,SG-****7108
+EMP-1143,Kok Wai Muniandy,kok.wai.muniandy.emp-1143@paylens-demo.my,OPS,Operations Executive,Full-Time,2022-08-04,4500.00,200.00,Active,****-****-7333,SG-****5655
+EMP-1144,Jia Hui Sim,jia.hui.sim.emp-1144@paylens-demo.my,OPS,Operations Manager,Contract,2022-06-03,3800.00,400.00,Active,****-****-7421,SG-****3112
+EMP-1145,Grace Yusof,grace.yusof.emp-1145@paylens-demo.my,OPS,Operations Manager,Full-Time,2024-11-28,4700.00,800.00,Active,****-****-9624,SG-****2531
+EMP-1146,Awang Gopal,awang.gopal.emp-1146@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2024-04-27,2900.00,650.00,Active,****-****-8967,SG-****4145
+EMP-1147,Danish Aziz,danish.aziz.emp-1147@paylens-demo.my,OPS,Operations Manager,Full-Time,2020-08-25,4300.00,300.00,Active,****-****-9626,SG-****1618
+EMP-1148,Firdaus Krishnan,firdaus.krishnan.emp-1148@paylens-demo.my,OPS,Operations Manager,Contract,2024-08-12,5000.00,1000.00,Active,****-****-3712,SG-****8170
+EMP-1149,Nurul Selvam,nurul.selvam.emp-1149@paylens-demo.my,OPS,Operations Lead,Full-Time,2023-02-23,6400.00,1200.00,Active,****-****-4833,SG-****9749
+EMP-1150,Wei Ming Liew,wei.ming.liew.emp-1150@paylens-demo.my,OPS,Senior Warehouse Supervisor,Executive,2022-03-21,9500.00,500.00,Active,****-****-8218,SG-****8564
+EMP-1151,Taufik Teoh,taufik.teoh.emp-1151@paylens-demo.my,OPS,Warehouse Supervisor,Contract,2024-07-11,4500.00,1000.00,Active,****-****-3267,SG-****5096
+EMP-1152,Siti Kamaruddin,siti.kamaruddin.emp-1152@paylens-demo.my,OPS,Supply Chain Analyst,Contract,2020-07-22,4750.00,300.00,Active,****-****-2374,SG-****3626
+EMP-1153,Mei Ling Maniam,mei.ling.maniam.emp-1153@paylens-demo.my,OPS,Supply Chain Analyst,Part-Time,2023-11-08,1650.00,100.00,Active,****-****-1436,SG-****7797
+EMP-1154,Siti Rajendran,siti.rajendran.emp-1154@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2022-02-20,4000.00,300.00,Active,****-****-2623,SG-****6493
+EMP-1155,Izzat Aziz,izzat.aziz.emp-1155@paylens-demo.my,OPS,Operations Lead,Full-Time,2024-10-14,7400.00,1200.00,Active,****-****-8349,SG-****1086
+EMP-1156,Farah Rahman,farah.rahman.emp-1156@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2025-02-04,6950.00,1000.00,Active,****-****-5934,SG-****2996
+EMP-1157,Siti Chong,siti.chong.emp-1157@paylens-demo.my,OPS,Operations Lead,Full-Time,2025-08-21,6750.00,1200.00,Active,****-****-9782,SG-****1269
+EMP-1158,Dayang Mansor,dayang.mansor.emp-1158@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2021-07-12,6400.00,650.00,Archived,****-****-7825,SG-****4068
+EMP-1159,Firdaus Yusof,firdaus.yusof.emp-1159@paylens-demo.my,OPS,Operations Executive,Full-Time,2021-12-18,4600.00,200.00,Active,****-****-7338,SG-****7116
+EMP-1160,Jia Hui Rahman,jia.hui.rahman.emp-1160@paylens-demo.my,OPS,Operations Manager,Full-Time,2025-03-07,3150.00,500.00,Active,****-****-6447,SG-****3185
+EMP-1161,Nurul Nair,nurul.nair.emp-1161@paylens-demo.my,OPS,Operations Lead,Full-Time,2021-02-17,6850.00,400.00,Active,****-****-3986,SG-****3209
+EMP-1162,Aisyah Rao,aisyah.rao.emp-1162@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2025-11-15,3800.00,500.00,Active,****-****-9444,SG-****7524
+EMP-1163,Ramesh Kamaruddin,ramesh.kamaruddin.emp-1163@paylens-demo.my,OPS,Operations Executive,Full-Time,2023-02-19,6550.00,500.00,Active,****-****-6438,SG-****5476
+EMP-1164,Hafiz Pillai,hafiz.pillai.emp-1164@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2022-01-03,4800.00,1200.00,Active,****-****-9129,SG-****9151
+EMP-1165,Siew Mei Bakar,siew.mei.bakar.emp-1165@paylens-demo.my,OPS,Logistics Coordinator,Full-Time,2025-06-16,3200.00,1000.00,Active,****-****-9937,SG-****5813
+EMP-1166,Zhi Hao Othman,zhi.hao.othman.emp-1166@paylens-demo.my,OPS,Operations Lead,Full-Time,2021-05-05,6100.00,650.00,Active,****-****-3730,SG-****8272
+EMP-1167,Jun Jie Maniam,jun.jie.maniam.emp-1167@paylens-demo.my,OPS,Operations Executive,Full-Time,2021-06-19,7150.00,800.00,Active,****-****-2229,SG-****7655
+EMP-1168,Siew Mei Mansor,siew.mei.mansor.emp-1168@paylens-demo.my,OPS,Operations Manager,Contract,2024-09-28,5250.00,200.00,Active,****-****-8179,SG-****1570
+EMP-1169,Zainab Ibrahim,zainab.ibrahim.emp-1169@paylens-demo.my,OPS,Operations Executive,Full-Time,2022-01-18,6050.00,800.00,Active,****-****-3513,SG-****8371
+EMP-1170,Siew Mei Pillai,siew.mei.pillai.emp-1170@paylens-demo.my,OPS,Supply Chain Analyst,Full-Time,2020-05-28,3200.00,400.00,Active,****-****-5566,SG-****5089
+EMP-1171,Hafiz Rahman,hafiz.rahman.emp-1171@paylens-demo.my,SLS,Business Development Manager,Full-Time,2025-01-08,7550.00,1000.00,Active,****-****-8311,SG-****4515
+EMP-1172,Kelvin Teoh,kelvin.teoh.emp-1172@paylens-demo.my,SLS,Account Executive,Full-Time,2024-12-19,11500.00,500.00,Active,****-****-8406,SG-****3828
+EMP-1173,Hakim Maniam,hakim.maniam.emp-1173@paylens-demo.my,SLS,Regional Sales Lead,Executive,2022-06-12,14100.00,800.00,Active,****-****-9882,SG-****5757
+EMP-1174,Xin Yi Tan,xin.yi.tan.emp-1174@paylens-demo.my,SLS,Account Executive,Full-Time,2022-04-16,10950.00,400.00,Active,****-****-4292,SG-****3275
+EMP-1175,Wei Ming Salleh,wei.ming.salleh.emp-1175@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2021-02-06,8000.00,800.00,Active,****-****-3126,SG-****2412
+EMP-1176,Aisyah Liew,aisyah.liew.emp-1176@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2020-06-12,9250.00,1200.00,Active,****-****-2208,SG-****3053
+EMP-1177,Zhi Hao Ibrahim,zhi.hao.ibrahim.emp-1177@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2024-11-26,8950.00,800.00,Active,****-****-3981,SG-****3114
+EMP-1178,Arjun Mansor,arjun.mansor.emp-1178@paylens-demo.my,SLS,Senior Sales Executive,Part-Time,2024-08-17,2050.00,200.00,Active,****-****-6286,SG-****4694
+EMP-1179,Jun Jie Bakar,jun.jie.bakar.emp-1179@paylens-demo.my,SLS,Business Development Manager,Part-Time,2023-04-07,2900.00,100.00,Active,****-****-9740,SG-****2530
+EMP-1180,Suresh Tan,suresh.tan.emp-1180@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2022-07-23,8200.00,400.00,Active,****-****-1674,SG-****1464
+EMP-1181,Farah Ismail,farah.ismail.emp-1181@paylens-demo.my,SLS,Senior Inside Sales Specialist,Executive,2023-12-24,13950.00,650.00,Active,****-****-1496,SG-****9159
+EMP-1182,Dayang Hamid,dayang.hamid.emp-1182@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2023-08-06,11150.00,1200.00,Active,****-****-5873,SG-****8430
+EMP-1183,Aisyah Hassan,aisyah.hassan.emp-1183@paylens-demo.my,SLS,Senior Sales Executive,Full-Time,2024-01-21,6900.00,1200.00,Active,****-****-6121,SG-****6231
+EMP-1184,Nabila Nair,nabila.nair.emp-1184@paylens-demo.my,SLS,Business Development Manager,Executive,2020-07-26,11150.00,800.00,Active,****-****-4960,SG-****8642
+EMP-1185,Hafiz Goh,hafiz.goh.emp-1185@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2023-02-02,4700.00,200.00,Active,****-****-7850,SG-****5067
+EMP-1186,Syafiq Subramaniam,syafiq.subramaniam.emp-1186@paylens-demo.my,SLS,Inside Sales Specialist,Part-Time,2020-10-03,2750.00,100.00,Active,****-****-9171,SG-****6055
+EMP-1187,Ananya Rahman,ananya.rahman.emp-1187@paylens-demo.my,SLS,Business Development Manager,Full-Time,2023-08-23,6700.00,1200.00,Active,****-****-1797,SG-****1828
+EMP-1188,Kok Wai Salleh,kok.wai.salleh.emp-1188@paylens-demo.my,SLS,Account Executive,Full-Time,2023-02-20,10250.00,1200.00,Active,****-****-8060,SG-****3194
+EMP-1189,Jia Hui Pillai,jia.hui.pillai.emp-1189@paylens-demo.my,SLS,Senior Sales Executive,Contract,2025-10-08,5500.00,1000.00,Active,****-****-6939,SG-****5728
+EMP-1190,Aisyah Muniandy,aisyah.muniandy.emp-1190@paylens-demo.my,SLS,Account Executive,Full-Time,2025-01-04,9650.00,650.00,Active,****-****-7453,SG-****7114
+EMP-1191,Pei Shan Chew,pei.shan.chew.emp-1191@paylens-demo.my,SLS,Account Executive,Part-Time,2020-08-19,2800.00,200.00,Active,****-****-1742,SG-****1637
+EMP-1192,Zainab Krishnan,zainab.krishnan.emp-1192@paylens-demo.my,SLS,Regional Sales Lead,Contract,2020-07-24,6550.00,400.00,Active,****-****-6218,SG-****3662
+EMP-1193,Priya Fong,priya.fong.emp-1193@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2020-08-27,5950.00,800.00,Active,****-****-9025,SG-****5911
+EMP-1194,Vikram Rahman,vikram.rahman.emp-1194@paylens-demo.my,SLS,Account Executive,Full-Time,2022-11-22,8900.00,1000.00,Active,****-****-8775,SG-****5350
+EMP-1195,Awang Koh,awang.koh.emp-1195@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2024-06-06,9300.00,1200.00,Active,****-****-7229,SG-****3421
+EMP-1196,Hidayah Chong,hidayah.chong.emp-1196@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2024-03-15,11100.00,300.00,Archived,****-****-3481,SG-****7765
+EMP-1197,Liyana Wong,liyana.wong.emp-1197@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2025-08-23,9700.00,1200.00,Active,****-****-4397,SG-****6325
+EMP-1198,Firdaus Kamaruddin,firdaus.kamaruddin.emp-1198@paylens-demo.my,SLS,Business Development Manager,Full-Time,2021-03-10,6100.00,400.00,Active,****-****-9950,SG-****6804
+EMP-1199,Hidayah Ong,hidayah.ong.emp-1199@paylens-demo.my,SLS,Senior Sales Executive,Full-Time,2023-03-20,5100.00,500.00,Active,****-****-5876,SG-****5735
+EMP-1200,Hakim Wong,hakim.wong.emp-1200@paylens-demo.my,SLS,Business Development Manager,Full-Time,2022-06-07,7450.00,1200.00,Active,****-****-5715,SG-****2996
+EMP-1201,Michelle Hamid,michelle.hamid.emp-1201@paylens-demo.my,SLS,Business Development Manager,Full-Time,2024-09-13,11350.00,800.00,Active,****-****-2294,SG-****6674
+EMP-1202,Deepak Ong,deepak.ong.emp-1202@paylens-demo.my,SLS,Regional Sales Lead,Contract,2023-04-19,4500.00,650.00,Active,****-****-4920,SG-****4972
+EMP-1203,Siti Bakar,siti.bakar.emp-1203@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2021-09-16,5450.00,300.00,Active,****-****-2647,SG-****3252
+EMP-1204,Ahmad Chew,ahmad.chew.emp-1204@paylens-demo.my,SLS,Business Development Manager,Executive,2020-12-27,11250.00,1200.00,Active,****-****-6262,SG-****5676
+EMP-1205,Awang Hassan,awang.hassan.emp-1205@paylens-demo.my,SLS,Senior Sales Executive,Part-Time,2025-12-04,2100.00,200.00,Active,****-****-7846,SG-****3880
+EMP-1206,Nurul Rajendran,nurul.rajendran.emp-1206@paylens-demo.my,SLS,Business Development Manager,Contract,2025-12-03,4300.00,650.00,On Leave,****-****-5662,SG-****8444
+EMP-1207,Awang Hamid,awang.hamid.emp-1207@paylens-demo.my,SLS,Senior Sales Executive,Full-Time,2020-09-08,10650.00,400.00,Active,****-****-2845,SG-****6417
+EMP-1208,Syafiq Rao,syafiq.rao.emp-1208@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2022-07-25,9300.00,200.00,Active,****-****-4164,SG-****3875
+EMP-1209,Kelvin Rajendran,kelvin.rajendran.emp-1209@paylens-demo.my,SLS,Senior Sales Executive,Contract,2021-11-06,6500.00,300.00,Active,****-****-3303,SG-****8822
+EMP-1210,Zhi Hao Chong,zhi.hao.chong.emp-1210@paylens-demo.my,SLS,Business Development Manager,Full-Time,2023-05-08,6650.00,1200.00,Active,****-****-1187,SG-****5285
+EMP-1211,Awang Pillai,awang.pillai.emp-1211@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2021-02-14,4100.00,300.00,Active,****-****-9233,SG-****6095
+EMP-1212,Liyana Razak,liyana.razak.emp-1212@paylens-demo.my,SLS,Senior Sales Executive,Full-Time,2023-11-13,11050.00,800.00,Active,****-****-8834,SG-****3509
+EMP-1213,Shalini Sim,shalini.sim.emp-1213@paylens-demo.my,SLS,Senior Sales Executive,Full-Time,2020-04-25,9150.00,1200.00,Active,****-****-5054,SG-****2341
+EMP-1214,Meera Maniam,meera.maniam.emp-1214@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2025-08-26,6450.00,300.00,Active,****-****-4312,SG-****9792
+EMP-1215,Izzat Tan,izzat.tan.emp-1215@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2024-01-15,7700.00,300.00,Active,****-****-2489,SG-****9361
+EMP-1216,Deepak Hassan,deepak.hassan.emp-1216@paylens-demo.my,SLS,Business Development Manager,Full-Time,2025-09-11,7650.00,1200.00,Active,****-****-1356,SG-****7487
+EMP-1217,Jia Hui Abdullah,jia.hui.abdullah.emp-1217@paylens-demo.my,SLS,Account Executive,Contract,2021-08-04,6950.00,200.00,Active,****-****-9866,SG-****1987
+EMP-1218,Aisyah Kamaruddin,aisyah.kamaruddin.emp-1218@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2021-08-18,6850.00,400.00,Active,****-****-8348,SG-****7184
+EMP-1219,Boon Kiat Yusof,boon.kiat.yusof.emp-1219@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2022-06-11,8850.00,400.00,Active,****-****-7439,SG-****9664
+EMP-1220,Zainab Ng,zainab.ng.emp-1220@paylens-demo.my,SLS,Regional Sales Lead,Contract,2021-02-24,8150.00,650.00,Active,****-****-7948,SG-****9715
+EMP-1221,Boon Kiat Ng,boon.kiat.ng.emp-1221@paylens-demo.my,SLS,Account Executive,Full-Time,2024-03-24,6350.00,650.00,Active,****-****-1527,SG-****7868
+EMP-1222,Kelvin Rahman,kelvin.rahman.emp-1222@paylens-demo.my,SLS,Account Executive,Full-Time,2021-05-03,4150.00,200.00,Active,****-****-5009,SG-****1724
+EMP-1223,Priya Maniam,priya.maniam.emp-1223@paylens-demo.my,SLS,Business Development Manager,Full-Time,2024-10-09,5300.00,200.00,Active,****-****-4836,SG-****6224
+EMP-1224,Michelle Sim,michelle.sim.emp-1224@paylens-demo.my,SLS,Regional Sales Lead,Contract,2022-12-16,8550.00,500.00,Active,****-****-4621,SG-****7775
+EMP-1225,Xin Yi Goh,xin.yi.goh.emp-1225@paylens-demo.my,SLS,Account Executive,Full-Time,2021-07-21,11100.00,400.00,Active,****-****-6642,SG-****7244
+EMP-1226,Meera Subramaniam,meera.subramaniam.emp-1226@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2022-02-14,6850.00,650.00,Active,****-****-8758,SG-****4948
+EMP-1227,Danish Liew,danish.liew.emp-1227@paylens-demo.my,SLS,Inside Sales Specialist,Contract,2025-09-11,4050.00,1200.00,Active,****-****-9683,SG-****3196
+EMP-1228,Boon Kiat Chong,boon.kiat.chong.emp-1228@paylens-demo.my,SLS,Account Executive,Full-Time,2021-04-19,6200.00,300.00,Active,****-****-9775,SG-****4120
+EMP-1229,Siti Goh,siti.goh.emp-1229@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2025-07-11,8400.00,200.00,Active,****-****-4555,SG-****8854
+EMP-1230,Intan Krishnan,intan.krishnan.emp-1230@paylens-demo.my,SLS,Account Executive,Full-Time,2024-03-18,10800.00,500.00,Active,****-****-8846,SG-****4974
+EMP-1231,Liyana Sim,liyana.sim.emp-1231@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2022-09-26,6750.00,500.00,Active,****-****-8639,SG-****9743
+EMP-1232,Awang Nair,awang.nair.emp-1232@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2021-02-12,6450.00,1200.00,Active,****-****-6246,SG-****4328
+EMP-1233,Siew Mei Subramaniam,siew.mei.subramaniam.emp-1233@paylens-demo.my,SLS,Business Development Manager,Full-Time,2024-09-15,8050.00,500.00,Archived,****-****-3497,SG-****4214
+EMP-1234,Pei Shan Ng,pei.shan.ng.emp-1234@paylens-demo.my,SLS,Inside Sales Specialist,Full-Time,2022-07-23,10200.00,1200.00,Active,****-****-9037,SG-****8550
+EMP-1235,Syafiq Nair,syafiq.nair.emp-1235@paylens-demo.my,SLS,Regional Sales Lead,Full-Time,2024-04-12,9300.00,1200.00,Active,****-****-1962,SG-****9584
+EMP-1236,Nurul Ibrahim,nurul.ibrahim.emp-1236@paylens-demo.my,CS,Senior Client Success Executive,Executive,2021-09-19,8000.00,200.00,Active,****-****-2113,SG-****3474
+EMP-1237,Ahmad Wong,ahmad.wong.emp-1237@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2020-11-14,4150.00,1200.00,Archived,****-****-1274,SG-****9673
+EMP-1238,Nabila Goh,nabila.goh.emp-1238@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2024-05-01,3800.00,1000.00,Active,****-****-9591,SG-****3439
+EMP-1239,Wei Ming Lee,wei.ming.lee.emp-1239@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2023-05-07,3650.00,800.00,Active,****-****-7112,SG-****7652
+EMP-1240,Shalini Yap,shalini.yap.emp-1240@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2025-06-09,5550.00,650.00,Active,****-****-2531,SG-****7640
+EMP-1241,Boon Kiat Muniandy,boon.kiat.muniandy.emp-1241@paylens-demo.my,CS,Onboarding Specialist,Full-Time,2024-06-03,2850.00,200.00,Active,****-****-6427,SG-****2562
+EMP-1242,Meera Ismail,meera.ismail.emp-1242@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2023-04-21,6400.00,1200.00,Active,****-****-5593,SG-****9897
+EMP-1243,Michelle Ismail,michelle.ismail.emp-1243@paylens-demo.my,CS,Onboarding Specialist,Full-Time,2024-01-08,6150.00,200.00,Active,****-****-2260,SG-****5903
+EMP-1244,Syafiq Yap,syafiq.yap.emp-1244@paylens-demo.my,CS,Client Success Executive,Full-Time,2020-04-12,6100.00,1000.00,Active,****-****-2284,SG-****9204
+EMP-1245,Rizal Nair,rizal.nair.emp-1245@paylens-demo.my,CS,CS Team Lead,Full-Time,2022-07-10,4450.00,300.00,Active,****-****-7499,SG-****6347
+EMP-1246,Muhammad Goh,muhammad.goh.emp-1246@paylens-demo.my,CS,Onboarding Specialist,Contract,2022-05-09,3800.00,500.00,Active,****-****-8075,SG-****4043
+EMP-1247,Hidayah Koh,hidayah.koh.emp-1247@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2023-07-31,2950.00,650.00,Active,****-****-5390,SG-****3526
+EMP-1248,Boon Kiat Zulkifli,boon.kiat.zulkifli.emp-1248@paylens-demo.my,CS,Onboarding Specialist,Full-Time,2025-04-26,3950.00,300.00,Archived,****-****-6896,SG-****5419
+EMP-1249,Amir Aziz,amir.aziz.emp-1249@paylens-demo.my,CS,CS Team Lead,Full-Time,2025-03-08,4400.00,1000.00,Archived,****-****-2524,SG-****6315
+EMP-1250,Boon Kiat Abdullah,boon.kiat.abdullah.emp-1250@paylens-demo.my,CS,Client Success Executive,Full-Time,2023-08-15,4250.00,300.00,Active,****-****-7237,SG-****3777
+EMP-1251,Zainab Goh,zainab.goh.emp-1251@paylens-demo.my,CS,Onboarding Specialist,Full-Time,2024-06-20,4650.00,300.00,Active,****-****-5911,SG-****8933
+EMP-1252,Aisyah Pillai,aisyah.pillai.emp-1252@paylens-demo.my,CS,Client Success Executive,Full-Time,2024-02-25,3650.00,1200.00,Active,****-****-5991,SG-****1110
+EMP-1253,Priya Krishnan,priya.krishnan.emp-1253@paylens-demo.my,CS,CS Team Lead,Contract,2021-05-28,3550.00,800.00,Active,****-****-3230,SG-****5922
+EMP-1254,Zhi Hao Sim,zhi.hao.sim.emp-1254@paylens-demo.my,CS,Senior Senior Support Engineer,Executive,2024-05-08,6800.00,800.00,Active,****-****-5775,SG-****9044
+EMP-1255,Michelle Chong,michelle.chong.emp-1255@paylens-demo.my,CS,CS Team Lead,Full-Time,2022-04-01,3800.00,1000.00,Active,****-****-4273,SG-****9939
+EMP-1256,Nadia Chew,nadia.chew.emp-1256@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2021-06-05,5650.00,500.00,Active,****-****-7703,SG-****9180
+EMP-1257,Zainab Liew,zainab.liew.emp-1257@paylens-demo.my,CS,CS Team Lead,Full-Time,2022-02-11,5350.00,1000.00,Active,****-****-8851,SG-****7566
+EMP-1258,Ramesh Mansor,ramesh.mansor.emp-1258@paylens-demo.my,CS,Senior Support Engineer,Part-Time,2025-12-06,2100.00,200.00,Active,****-****-9796,SG-****2392
+EMP-1259,Amir Chong,amir.chong.emp-1259@paylens-demo.my,CS,Senior Support Engineer,Full-Time,2021-11-11,4100.00,200.00,Active,****-****-8052,SG-****2735
+EMP-1260,Ahmad Othman,ahmad.othman.emp-1260@paylens-demo.my,CS,Onboarding Specialist,Full-Time,2021-05-06,4750.00,500.00,Active,****-****-9199,SG-****3469
+EMP-1261,Jun Jie Rahman,jun.jie.rahman.emp-1261@paylens-demo.my,CS,Client Success Executive,Full-Time,2025-01-15,3850.00,300.00,Active,****-****-6707,SG-****6110
+EMP-1262,Pei Shan Rao,pei.shan.rao.emp-1262@paylens-demo.my,CS,Onboarding Specialist,Contract,2021-01-01,4050.00,800.00,Active,****-****-6225,SG-****2100
+EMP-1263,Xin Yi Ismail,xin.yi.ismail.emp-1263@paylens-demo.my,CS,Client Success Executive,Contract,2025-02-12,2600.00,800.00,Active,****-****-4996,SG-****9454
+EMP-1264,Nadia Chew,nadia.chew.emp-1264@paylens-demo.my,CS,Client Success Executive,Full-Time,2023-09-29,4950.00,1200.00,Active,****-****-4053,SG-****8080
+EMP-1265,Priya Rahman,priya.rahman.emp-1265@paylens-demo.my,CS,Client Success Executive,Full-Time,2021-07-11,6300.00,1200.00,Active,****-****-4371,SG-****5560
+EMP-1266,Yasmin Ibrahim,yasmin.ibrahim.emp-1266@paylens-demo.my,CS,Onboarding Specialist,Full-Time,2022-03-29,5950.00,400.00,Active,****-****-2867,SG-****5298
+EMP-1267,Firdaus Salleh,firdaus.salleh.emp-1267@paylens-demo.my,CS,Senior Support Engineer,Full-Time,2021-12-10,5300.00,1000.00,Active,****-****-6766,SG-****8501
+EMP-1268,Kelvin Lim,kelvin.lim.emp-1268@paylens-demo.my,CS,Senior Support Engineer,Contract,2025-05-23,4750.00,650.00,Active,****-****-2931,SG-****4908
+EMP-1269,Xin Yi Razak,xin.yi.razak.emp-1269@paylens-demo.my,CS,CS Team Lead,Full-Time,2021-08-26,5500.00,1000.00,Active,****-****-7286,SG-****7931
+EMP-1270,Nadia Salleh,nadia.salleh.emp-1270@paylens-demo.my,CS,Client Success Executive,Full-Time,2024-06-21,5500.00,400.00,Active,****-****-4065,SG-****6154
+EMP-1271,Deepak Fong,deepak.fong.emp-1271@paylens-demo.my,CS,Onboarding Specialist,Full-Time,2020-11-28,4100.00,200.00,Active,****-****-9281,SG-****9109
+EMP-1272,Kavitha Salleh,kavitha.salleh.emp-1272@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2024-06-19,6150.00,1200.00,Active,****-****-4613,SG-****5785
+EMP-1273,Nurul Goh,nurul.goh.emp-1273@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2020-10-15,3800.00,1200.00,Active,****-****-2871,SG-****5389
+EMP-1274,Taufik Hamid,taufik.hamid.emp-1274@paylens-demo.my,CS,Onboarding Specialist,Contract,2021-05-24,3500.00,200.00,Active,****-****-2677,SG-****5055
+EMP-1275,Xin Yi Ismail,xin.yi.ismail.emp-1275@paylens-demo.my,CS,Customer Support Specialist,Full-Time,2021-06-02,4050.00,300.00,Active,****-****-4882,SG-****4438
+EMP-1276,Rizal Koh,rizal.koh.emp-1276@paylens-demo.my,CS,Client Success Executive,Full-Time,2024-06-25,6200.00,1000.00,Active,****-****-4390,SG-****1972
+EMP-1277,Michelle Nair,michelle.nair.emp-1277@paylens-demo.my,CS,Senior Support Engineer,Full-Time,2022-09-18,5100.00,400.00,Active,****-****-5740,SG-****5380
+EMP-1278,Suresh Othman,suresh.othman.emp-1278@paylens-demo.my,CS,Client Success Executive,Full-Time,2025-09-05,5750.00,1000.00,Active,****-****-3174,SG-****5090
+EMP-1279,Izzat Subramaniam,izzat.subramaniam.emp-1279@paylens-demo.my,CS,Senior Support Engineer,Contract,2020-11-08,4950.00,1000.00,Active,****-****-7786,SG-****7146
+EMP-1280,Deepak Ibrahim,deepak.ibrahim.emp-1280@paylens-demo.my,CS,Senior Support Engineer,Full-Time,2021-10-28,6300.00,300.00,Active,****-****-7046,SG-****8449
+EMP-1281,Ananya Subramaniam,ananya.subramaniam.emp-1281@paylens-demo.my,CS,Senior Support Engineer,Full-Time,2021-03-15,6250.00,300.00,Active,****-****-2037,SG-****9756
+EMP-1282,Priya Wong,priya.wong.emp-1282@paylens-demo.my,CS,Senior Senior Support Engineer,Executive,2023-05-02,8400.00,1200.00,Active,****-****-6533,SG-****9967
+EMP-1283,Michelle Aziz,michelle.aziz.emp-1283@paylens-demo.my,CS,Onboarding Specialist,Full-Time,2025-10-19,4650.00,800.00,Active,****-****-1266,SG-****3035
+EMP-1284,Syafiq Maniam,syafiq.maniam.emp-1284@paylens-demo.my,CS,Client Success Executive,Full-Time,2024-01-28,6750.00,1000.00,Active,****-****-5945,SG-****3604
+EMP-1285,Mei Ling Yusof,mei.ling.yusof.emp-1285@paylens-demo.my,CS,Senior Support Engineer,Full-Time,2024-06-27,3650.00,800.00,Active,****-****-4836,SG-****8032
+EMP-1286,Awang Yusof,awang.yusof.emp-1286@paylens-demo.my,CS,Client Success Executive,Full-Time,2025-06-20,2600.00,1200.00,Active,****-****-9510,SG-****8291
+EMP-1287,Ahmad Abdullah,ahmad.abdullah.emp-1287@paylens-demo.my,CS,Client Success Executive,Full-Time,2024-11-10,6050.00,1000.00,Active,****-****-7276,SG-****2463
+EMP-1288,Nabila Othman,nabila.othman.emp-1288@paylens-demo.my,CS,Client Success Executive,Full-Time,2024-10-21,4150.00,650.00,Active,****-****-3340,SG-****2120
+EMP-1289,Meera Yap,meera.yap.emp-1289@paylens-demo.my,CS,Client Success Executive,Full-Time,2022-05-28,5350.00,1200.00,Active,****-****-7745,SG-****8248
+EMP-1290,Intan Yusof,intan.yusof.emp-1290@paylens-demo.my,CS,Onboarding Specialist,Part-Time,2022-01-14,1550.00,200.00,Active,****-****-6152,SG-****3290
+EMP-1291,Wei Ming Goh,wei.ming.goh.emp-1291@paylens-demo.my,FIN,Finance Manager,Full-Time,2026-01-16,6350.00,650.00,Active,****-****-5942,SG-****4366
+EMP-1292,Meera Sim,meera.sim.emp-1292@paylens-demo.my,FIN,Senior Accountant,Full-Time,2025-09-24,10650.00,650.00,Active,****-****-9108,SG-****7322
+EMP-1293,Hafiz Chong,hafiz.chong.emp-1293@paylens-demo.my,FIN,Senior Accountant,Full-Time,2022-04-17,9300.00,200.00,Active,****-****-7337,SG-****7895
+EMP-1294,Siew Mei Hamid,siew.mei.hamid.emp-1294@paylens-demo.my,FIN,Accountant,Full-Time,2026-02-26,10750.00,300.00,Active,****-****-5295,SG-****4534
+EMP-1295,Nurul Hassan,nurul.hassan.emp-1295@paylens-demo.my,FIN,Senior Payroll Specialist,Executive,2020-09-21,13700.00,650.00,Active,****-****-7590,SG-****2350
+EMP-1296,Dayang Hamid,dayang.hamid.emp-1296@paylens-demo.my,FIN,Senior Accountant,Full-Time,2022-11-13,5500.00,300.00,Active,****-****-3545,SG-****9788
+EMP-1297,Zhi Hao Rajendran,zhi.hao.rajendran.emp-1297@paylens-demo.my,FIN,Finance Manager,Full-Time,2022-11-12,10750.00,300.00,Active,****-****-4909,SG-****1948
+EMP-1298,Wei Ming Yusof,wei.ming.yusof.emp-1298@paylens-demo.my,FIN,Finance Manager,Part-Time,2024-05-16,2450.00,150.00,Active,****-****-3248,SG-****1185
+EMP-1299,Syafiq Salleh,syafiq.salleh.emp-1299@paylens-demo.my,FIN,Finance Manager,Executive,2024-06-21,14300.00,650.00,Active,****-****-5403,SG-****2934
+EMP-1300,Taufik Rahman,taufik.rahman.emp-1300@paylens-demo.my,FIN,Treasury Executive,Full-Time,2023-05-24,7900.00,300.00,Active,****-****-2262,SG-****9128
+EMP-1301,Shalini Mansor,shalini.mansor.emp-1301@paylens-demo.my,FIN,Accountant,Full-Time,2022-03-21,8500.00,400.00,Active,****-****-2889,SG-****4742
+EMP-1302,Rizal Mansor,rizal.mansor.emp-1302@paylens-demo.my,FIN,Financial Analyst,Full-Time,2023-08-08,11600.00,200.00,Active,****-****-7274,SG-****3458
+EMP-1303,Nadia Ismail,nadia.ismail.emp-1303@paylens-demo.my,FIN,Payroll Specialist,Full-Time,2023-10-29,12050.00,1000.00,Active,****-****-6241,SG-****5444
+EMP-1304,Aisyah Yap,aisyah.yap.emp-1304@paylens-demo.my,FIN,Treasury Executive,Full-Time,2024-05-01,8500.00,200.00,Active,****-****-1752,SG-****7568
+EMP-1305,Aisyah Rao,aisyah.rao.emp-1305@paylens-demo.my,FIN,Payroll Specialist,Contract,2022-09-03,9200.00,650.00,Active,****-****-1130,SG-****7044
+EMP-1306,Khairul Teoh,khairul.teoh.emp-1306@paylens-demo.my,FIN,Payroll Specialist,Full-Time,2021-02-20,6800.00,500.00,Active,****-****-4201,SG-****9954
+EMP-1307,Yasmin Chong,yasmin.chong.emp-1307@paylens-demo.my,FIN,Finance Manager,Full-Time,2023-09-24,12200.00,200.00,Active,****-****-1157,SG-****6488
+EMP-1308,Ahmad Muniandy,ahmad.muniandy.emp-1308@paylens-demo.my,FIN,Senior Accountant,Contract,2024-01-16,8900.00,300.00,Active,****-****-7878,SG-****9061
+EMP-1309,Siti Zulkifli,siti.zulkifli.emp-1309@paylens-demo.my,FIN,Financial Analyst,Full-Time,2020-07-07,5000.00,500.00,Active,****-****-8511,SG-****2391
+EMP-1310,Darren Othman,darren.othman.emp-1310@paylens-demo.my,FIN,Accountant,Full-Time,2025-07-03,9700.00,1000.00,Active,****-****-8126,SG-****3141
+EMP-1311,Wei Ming Teoh,wei.ming.teoh.emp-1311@paylens-demo.my,FIN,Financial Analyst,Full-Time,2022-09-07,6900.00,1000.00,Active,****-****-4827,SG-****2223
+EMP-1312,Khairul Aziz,khairul.aziz.emp-1312@paylens-demo.my,FIN,Payroll Specialist,Contract,2025-02-27,7850.00,400.00,Active,****-****-6145,SG-****7660
+EMP-1313,Hafiz Hamid,hafiz.hamid.emp-1313@paylens-demo.my,FIN,Accountant,Full-Time,2022-11-20,10800.00,1200.00,Active,****-****-2481,SG-****3582
+EMP-1314,Hidayah Liew,hidayah.liew.emp-1314@paylens-demo.my,FIN,Financial Analyst,Contract,2023-12-07,8650.00,200.00,Active,****-****-3430,SG-****2494
+EMP-1315,Hakim Chong,hakim.chong.emp-1315@paylens-demo.my,FIN,Senior Senior Accountant,Executive,2022-12-28,13700.00,200.00,Active,****-****-1509,SG-****7625
+EMP-1316,Deepak Chew,deepak.chew.emp-1316@paylens-demo.my,FIN,Senior Accountant,Contract,2025-03-14,5400.00,1200.00,Active,****-****-2989,SG-****1195
+EMP-1317,Siti Ng,siti.ng.emp-1317@paylens-demo.my,FIN,Financial Analyst,Full-Time,2025-05-26,11300.00,800.00,Active,****-****-2228,SG-****1357
+EMP-1318,Aisyah Lee,aisyah.lee.emp-1318@paylens-demo.my,FIN,Payroll Specialist,Part-Time,2022-08-16,2850.00,100.00,Active,****-****-1829,SG-****3752
+EMP-1319,Michelle Gopal,michelle.gopal.emp-1319@paylens-demo.my,FIN,Senior Accountant,Contract,2022-01-19,6450.00,200.00,Active,****-****-6799,SG-****4517
+EMP-1320,Nadia Goh,nadia.goh.emp-1320@paylens-demo.my,FIN,Payroll Specialist,Full-Time,2023-08-03,11800.00,200.00,Active,****-****-7750,SG-****8848
+EMP-1321,Siti Yusof,siti.yusof.emp-1321@paylens-demo.my,FIN,Treasury Executive,Full-Time,2020-06-12,5400.00,500.00,Active,****-****-1319,SG-****7266
+EMP-1322,Hakim Nair,hakim.nair.emp-1322@paylens-demo.my,FIN,Financial Analyst,Full-Time,2020-09-16,10900.00,800.00,Active,****-****-3946,SG-****1427
+EMP-1323,Zhi Hao Sim,zhi.hao.sim.emp-1323@paylens-demo.my,FIN,Payroll Specialist,Full-Time,2025-09-08,11900.00,650.00,Active,****-****-9674,SG-****6856
+EMP-1324,Taufik Koh,taufik.koh.emp-1324@paylens-demo.my,FIN,Senior Financial Analyst,Executive,2023-07-25,16500.00,300.00,Active,****-****-9743,SG-****1916
+EMP-1325,Yasmin Ng,yasmin.ng.emp-1325@paylens-demo.my,FIN,Senior Accountant,Full-Time,2022-05-13,12650.00,1000.00,Active,****-****-3885,SG-****4875
+EMP-1326,Darren Subramaniam,darren.subramaniam.emp-1326@paylens-demo.my,FIN,Treasury Executive,Contract,2022-05-26,8650.00,200.00,Active,****-****-3328,SG-****4084
+EMP-1327,Ananya Hamid,ananya.hamid.emp-1327@paylens-demo.my,FIN,Senior Accountant,Full-Time,2025-09-17,8400.00,300.00,Active,****-****-1326,SG-****9625
+EMP-1328,Vikram Abdullah,vikram.abdullah.emp-1328@paylens-demo.my,FIN,Financial Analyst,Full-Time,2022-07-10,9500.00,400.00,Active,****-****-1975,SG-****1359
+EMP-1329,Izzat Koh,izzat.koh.emp-1329@paylens-demo.my,FIN,Accountant,Full-Time,2020-06-10,5400.00,300.00,Active,****-****-7120,SG-****7481
+EMP-1330,Darren Othman,darren.othman.emp-1330@paylens-demo.my,FIN,Payroll Specialist,Full-Time,2021-06-11,6950.00,400.00,Active,****-****-6198,SG-****3854
+EMP-1331,Hakim Chew,hakim.chew.emp-1331@paylens-demo.my,FIN,Senior Accountant,Full-Time,2023-11-03,12200.00,800.00,Active,****-****-7199,SG-****6026
+EMP-1332,Nabila Teoh,nabila.teoh.emp-1332@paylens-demo.my,FIN,Financial Analyst,Full-Time,2025-12-24,10450.00,1000.00,Active,****-****-4619,SG-****2705
+EMP-1333,Ananya Zulkifli,ananya.zulkifli.emp-1333@paylens-demo.my,FIN,Accountant,Full-Time,2022-10-05,4850.00,800.00,Active,****-****-6500,SG-****8317
+EMP-1334,Ahmad Ong,ahmad.ong.emp-1334@paylens-demo.my,FIN,Finance Manager,Full-Time,2023-06-19,10150.00,800.00,Active,****-****-1020,SG-****1788
+EMP-1335,Boon Kiat Maniam,boon.kiat.maniam.emp-1335@paylens-demo.my,FIN,Financial Analyst,Full-Time,2020-10-24,12550.00,1000.00,Active,****-****-9946,SG-****7149
+EMP-1336,Amir Kamaruddin,amir.kamaruddin.emp-1336@paylens-demo.my,MKT,Digital Marketing Executive,Contract,2024-07-08,6050.00,500.00,Active,****-****-5831,SG-****1328
+EMP-1337,Zhi Hao Ong,zhi.hao.ong.emp-1337@paylens-demo.my,MKT,Senior Digital Marketing Executive,Executive,2022-02-18,9300.00,400.00,Active,****-****-9962,SG-****2525
+EMP-1338,Pei Shan Sim,pei.shan.sim.emp-1338@paylens-demo.my,MKT,Senior Content Strategist,Executive,2021-07-04,12350.00,200.00,Active,****-****-8113,SG-****3573
+EMP-1339,Siti Othman,siti.othman.emp-1339@paylens-demo.my,MKT,Performance Marketer,Full-Time,2020-04-14,9650.00,1000.00,Active,****-****-5872,SG-****4891
+EMP-1340,Amir Hassan,amir.hassan.emp-1340@paylens-demo.my,MKT,Digital Marketing Executive,Full-Time,2024-08-14,6900.00,1200.00,Active,****-****-8005,SG-****2435
+EMP-1341,Kok Wai Sim,kok.wai.sim.emp-1341@paylens-demo.my,MKT,Digital Marketing Executive,Full-Time,2024-06-05,4000.00,500.00,Active,****-****-8758,SG-****2892
+EMP-1342,Xin Yi Rajendran,xin.yi.rajendran.emp-1342@paylens-demo.my,MKT,Brand Executive,Full-Time,2025-04-27,9150.00,650.00,Active,****-****-4029,SG-****7078
+EMP-1343,Boon Kiat Pillai,boon.kiat.pillai.emp-1343@paylens-demo.my,MKT,Performance Marketer,Full-Time,2021-02-16,3700.00,1200.00,Active,****-****-2009,SG-****3476
+EMP-1344,Yasmin Othman,yasmin.othman.emp-1344@paylens-demo.my,MKT,Brand Executive,Full-Time,2023-10-17,5600.00,1000.00,Active,****-****-9561,SG-****7858
+EMP-1345,Ramesh Kamaruddin,ramesh.kamaruddin.emp-1345@paylens-demo.my,MKT,Digital Marketing Executive,Full-Time,2025-06-16,4900.00,650.00,Active,****-****-9226,SG-****9467
+EMP-1346,Michelle Fong,michelle.fong.emp-1346@paylens-demo.my,MKT,Content Strategist,Full-Time,2024-05-27,9500.00,1200.00,Active,****-****-4471,SG-****4157
+EMP-1347,Zainab Ismail,zainab.ismail.emp-1347@paylens-demo.my,MKT,Content Strategist,Full-Time,2024-01-29,9700.00,1000.00,Active,****-****-5225,SG-****6238
+EMP-1348,Nabila Ibrahim,nabila.ibrahim.emp-1348@paylens-demo.my,MKT,Digital Marketing Executive,Full-Time,2023-03-31,6950.00,800.00,Active,****-****-9561,SG-****7874
+EMP-1349,Hafiz Selvam,hafiz.selvam.emp-1349@paylens-demo.my,MKT,Digital Marketing Executive,Full-Time,2025-02-27,7050.00,300.00,Active,****-****-5687,SG-****9775
+EMP-1350,Jun Jie Selvam,jun.jie.selvam.emp-1350@paylens-demo.my,MKT,Brand Executive,Full-Time,2025-12-03,7600.00,1200.00,Active,****-****-3356,SG-****7581
+EMP-1351,Nurul Rajendran,nurul.rajendran.emp-1351@paylens-demo.my,MKT,Performance Marketer,Part-Time,2021-01-05,2200.00,100.00,Active,****-****-1331,SG-****6535
+EMP-1352,Xin Yi Liew,xin.yi.liew.emp-1352@paylens-demo.my,MKT,Brand Executive,Full-Time,2023-10-15,6550.00,300.00,Active,****-****-6257,SG-****5414
+EMP-1353,Nabila Selvam,nabila.selvam.emp-1353@paylens-demo.my,MKT,Brand Executive,Full-Time,2023-12-22,3950.00,1200.00,Active,****-****-8937,SG-****9462
+EMP-1354,Siew Mei Hassan,siew.mei.hassan.emp-1354@paylens-demo.my,MKT,Marketing Manager,Full-Time,2020-08-29,4400.00,650.00,Active,****-****-1474,SG-****3846
+EMP-1355,Khairul Lee,khairul.lee.emp-1355@paylens-demo.my,MKT,Content Strategist,Contract,2025-10-10,4250.00,1200.00,Active,****-****-5488,SG-****7035
+EMP-1356,Shalini Mansor,shalini.mansor.emp-1356@paylens-demo.my,MKT,Marketing Manager,Full-Time,2023-08-19,9300.00,200.00,Active,****-****-8308,SG-****3909
+EMP-1357,Vikram Koh,vikram.koh.emp-1357@paylens-demo.my,MKT,Brand Executive,Full-Time,2025-04-30,5600.00,650.00,Active,****-****-1813,SG-****3669
+EMP-1358,Michelle Wong,michelle.wong.emp-1358@paylens-demo.my,MKT,Marketing Manager,Contract,2023-04-29,6400.00,500.00,Active,****-****-1328,SG-****1145
+EMP-1359,Vikram Aziz,vikram.aziz.emp-1359@paylens-demo.my,MKT,Performance Marketer,Full-Time,2023-11-01,7250.00,200.00,Active,****-****-5511,SG-****7943
+EMP-1360,Boon Kiat Nair,boon.kiat.nair.emp-1360@paylens-demo.my,MKT,Brand Executive,Full-Time,2020-07-03,4800.00,650.00,Active,****-****-2676,SG-****1120
+EMP-1361,Suresh Pillai,suresh.pillai.emp-1361@paylens-demo.my,MKT,Brand Executive,Full-Time,2022-12-30,7200.00,650.00,Active,****-****-2045,SG-****6509
+EMP-1362,Mei Ling Subramaniam,mei.ling.subramaniam.emp-1362@paylens-demo.my,MKT,Content Strategist,Contract,2024-03-25,4300.00,650.00,Active,****-****-1930,SG-****7620
+EMP-1363,Firdaus Subramaniam,firdaus.subramaniam.emp-1363@paylens-demo.my,MKT,Brand Executive,Full-Time,2023-01-11,8000.00,1200.00,Active,****-****-7628,SG-****7361
+EMP-1364,Rizal Ismail,rizal.ismail.emp-1364@paylens-demo.my,MKT,Content Strategist,Full-Time,2022-06-30,9750.00,500.00,Active,****-****-9759,SG-****8794
+EMP-1365,Firdaus Nair,firdaus.nair.emp-1365@paylens-demo.my,MKT,Content Strategist,Full-Time,2023-01-18,8800.00,400.00,Active,****-****-5237,SG-****3999
+EMP-1366,Hidayah Krishnan,hidayah.krishnan.emp-1366@paylens-demo.my,MKT,Performance Marketer,Full-Time,2022-11-25,4800.00,500.00,Active,****-****-7089,SG-****5269
+EMP-1367,Darren Teoh,darren.teoh.emp-1367@paylens-demo.my,MKT,Content Strategist,Full-Time,2025-07-18,4150.00,200.00,Active,****-****-9199,SG-****2963
+EMP-1368,Hidayah Muniandy,hidayah.muniandy.emp-1368@paylens-demo.my,MKT,Performance Marketer,Full-Time,2024-10-20,6050.00,400.00,Active,****-****-7704,SG-****8496
+EMP-1369,Izzat Subramaniam,izzat.subramaniam.emp-1369@paylens-demo.my,MKT,Content Strategist,Contract,2020-11-15,3850.00,300.00,Active,****-****-6134,SG-****1950
+EMP-1370,Ahmad Maniam,ahmad.maniam.emp-1370@paylens-demo.my,MKT,Digital Marketing Executive,Full-Time,2024-07-26,8250.00,400.00,Active,****-****-3120,SG-****8105
+EMP-1371,Dayang Gopal,dayang.gopal.emp-1371@paylens-demo.my,MKT,Performance Marketer,Full-Time,2026-04-16,9600.00,1000.00,On Leave,****-****-1230,SG-****6279
+EMP-1372,Yasmin Bakar,yasmin.bakar.emp-1372@paylens-demo.my,MKT,Performance Marketer,Full-Time,2023-10-22,7750.00,500.00,Active,****-****-6113,SG-****3112
+EMP-1373,Amir Muniandy,amir.muniandy.emp-1373@paylens-demo.my,MKT,Performance Marketer,Full-Time,2025-10-30,5350.00,300.00,Active,****-****-8469,SG-****9524
+EMP-1374,Grace Bakar,grace.bakar.emp-1374@paylens-demo.my,MKT,Brand Executive,Full-Time,2022-07-02,9100.00,400.00,Active,****-****-6885,SG-****4087
+EMP-1375,Syafiq Rajendran,syafiq.rajendran.emp-1375@paylens-demo.my,MKT,Marketing Manager,Full-Time,2023-12-22,4850.00,400.00,Active,****-****-9267,SG-****3768
+EMP-1376,Hafiz Pillai,hafiz.pillai.emp-1376@paylens-demo.my,MKT,Marketing Manager,Full-Time,2023-06-23,8450.00,1000.00,Active,****-****-1796,SG-****1785
+EMP-1377,Firdaus Othman,firdaus.othman.emp-1377@paylens-demo.my,MKT,Digital Marketing Executive,Full-Time,2021-09-01,3550.00,300.00,Active,****-****-9966,SG-****5140
+EMP-1378,Vikram Zulkifli,vikram.zulkifli.emp-1378@paylens-demo.my,DAT,Data Analyst,Full-Time,2022-12-19,12150.00,200.00,Active,****-****-9524,SG-****5423
+EMP-1379,Kelvin Sim,kelvin.sim.emp-1379@paylens-demo.my,DAT,Data Analyst,Full-Time,2020-08-09,9550.00,300.00,Active,****-****-5631,SG-****2867
+EMP-1380,Amir Salleh,amir.salleh.emp-1380@paylens-demo.my,DAT,Data Engineer,Full-Time,2020-06-23,7450.00,650.00,Active,****-****-7713,SG-****5839
+EMP-1381,Syafiq Ismail,syafiq.ismail.emp-1381@paylens-demo.my,DAT,Data Analyst,Full-Time,2022-08-20,14350.00,1200.00,Active,****-****-2458,SG-****2809
+EMP-1382,Michelle Salleh,michelle.salleh.emp-1382@paylens-demo.my,DAT,Senior Data Analyst,Full-Time,2025-03-17,6350.00,300.00,Active,****-****-8483,SG-****5850
+EMP-1383,Jia Hui Rao,jia.hui.rao.emp-1383@paylens-demo.my,DAT,Data Engineer,Full-Time,2023-01-31,13400.00,200.00,Active,****-****-7979,SG-****2898
+EMP-1384,Amir Ismail,amir.ismail.emp-1384@paylens-demo.my,DAT,Machine Learning Engineer,Full-Time,2022-08-28,6850.00,400.00,Active,****-****-5395,SG-****2522
+EMP-1385,Siew Mei Krishnan,siew.mei.krishnan.emp-1385@paylens-demo.my,DAT,Machine Learning Engineer,Full-Time,2023-04-18,9400.00,1200.00,Active,****-****-7909,SG-****3732
+EMP-1386,Hafiz Aziz,hafiz.aziz.emp-1386@paylens-demo.my,DAT,Analytics Lead,Full-Time,2025-03-07,6050.00,400.00,Active,****-****-8908,SG-****8178
+EMP-1387,Nadia Fong,nadia.fong.emp-1387@paylens-demo.my,DAT,Machine Learning Engineer,Full-Time,2024-11-16,9000.00,200.00,Active,****-****-2850,SG-****7738
+EMP-1388,Deepak Ismail,deepak.ismail.emp-1388@paylens-demo.my,DAT,Analytics Lead,Full-Time,2020-06-16,11850.00,200.00,Active,****-****-4669,SG-****6542
+EMP-1389,Meera Bakar,meera.bakar.emp-1389@paylens-demo.my,DAT,Machine Learning Engineer,Full-Time,2023-07-22,11500.00,1000.00,Active,****-****-3435,SG-****1894
+EMP-1390,Ahmad Tan,ahmad.tan.emp-1390@paylens-demo.my,DAT,Machine Learning Engineer,Full-Time,2024-06-27,10050.00,1200.00,Active,****-****-6253,SG-****4946
+EMP-1391,Pei Shan Goh,pei.shan.goh.emp-1391@paylens-demo.my,DAT,Data Analyst,Full-Time,2021-10-27,7650.00,1000.00,Active,****-****-8521,SG-****8277
+EMP-1392,Michelle Maniam,michelle.maniam.emp-1392@paylens-demo.my,DAT,Data Analyst,Full-Time,2025-01-04,10350.00,800.00,Active,****-****-2681,SG-****7609
+EMP-1393,Kavitha Ismail,kavitha.ismail.emp-1393@paylens-demo.my,DAT,Analytics Lead,Full-Time,2022-12-05,5500.00,300.00,Active,****-****-4389,SG-****8474
+EMP-1394,Pei Shan Pillai,pei.shan.pillai.emp-1394@paylens-demo.my,DAT,Analytics Lead,Contract,2022-08-15,11400.00,1200.00,Active,****-****-8751,SG-****6952
+EMP-1395,Hakim Maniam,hakim.maniam.emp-1395@paylens-demo.my,DAT,Data Engineer,Full-Time,2026-04-27,12850.00,500.00,Active,****-****-9973,SG-****9552
+EMP-1396,Siew Mei Othman,siew.mei.othman.emp-1396@paylens-demo.my,DAT,Analytics Lead,Full-Time,2021-10-02,7100.00,400.00,Active,****-****-4209,SG-****4072
+EMP-1397,Hafiz Rajendran,hafiz.rajendran.emp-1397@paylens-demo.my,DAT,Machine Learning Engineer,Full-Time,2022-07-21,13500.00,500.00,Active,****-****-1761,SG-****3018
+EMP-1398,Taufik Maniam,taufik.maniam.emp-1398@paylens-demo.my,DAT,Analytics Lead,Full-Time,2020-09-30,11200.00,400.00,On Leave,****-****-8091,SG-****8912
+EMP-1399,Suresh Lim,suresh.lim.emp-1399@paylens-demo.my,DAT,Analytics Lead,Full-Time,2025-03-07,7200.00,400.00,Active,****-****-6273,SG-****9259
+EMP-1400,Boon Kiat Selvam,boon.kiat.selvam.emp-1400@paylens-demo.my,DAT,Senior Data Engineer,Executive,2023-04-11,19250.00,500.00,Active,****-****-5819,SG-****8419
+EMP-1401,Zainab Aziz,zainab.aziz.emp-1401@paylens-demo.my,DAT,Analytics Lead,Full-Time,2022-10-28,12300.00,650.00,Active,****-****-4560,SG-****4291
+EMP-1402,Intan Fong,intan.fong.emp-1402@paylens-demo.my,DAT,Data Engineer,Full-Time,2024-05-07,12150.00,400.00,Active,****-****-2890,SG-****6771
+EMP-1403,Daniel Kamaruddin,daniel.kamaruddin.emp-1403@paylens-demo.my,DAT,Machine Learning Engineer,Full-Time,2020-05-10,14650.00,1000.00,Active,****-****-1209,SG-****9564
+EMP-1404,Amir Rahman,amir.rahman.emp-1404@paylens-demo.my,DAT,Senior Data Analyst,Full-Time,2024-02-07,6000.00,200.00,Active,****-****-5695,SG-****5105
+EMP-1405,Izzat Hassan,izzat.hassan.emp-1405@paylens-demo.my,DAT,Data Analyst,Full-Time,2022-04-27,8350.00,200.00,Active,****-****-4675,SG-****7371
+EMP-1406,Wei Ming Mansor,wei.ming.mansor.emp-1406@paylens-demo.my,DAT,Machine Learning Engineer,Contract,2025-10-25,11250.00,650.00,Active,****-****-7825,SG-****6122
+EMP-1407,Daniel Hassan,daniel.hassan.emp-1407@paylens-demo.my,DAT,Data Engineer,Full-Time,2023-10-25,7950.00,1200.00,Active,****-****-9955,SG-****4218
+EMP-1408,Taufik Lee,taufik.lee.emp-1408@paylens-demo.my,DAT,Analytics Lead,Full-Time,2024-03-31,7200.00,300.00,Active,****-****-2955,SG-****7180
+EMP-1409,Nurul Gopal,nurul.gopal.emp-1409@paylens-demo.my,DAT,Senior Data Analyst,Full-Time,2023-06-26,8050.00,400.00,Archived,****-****-1654,SG-****3518
+EMP-1410,Zhi Hao Sim,zhi.hao.sim.emp-1410@paylens-demo.my,DAT,Analytics Lead,Full-Time,2020-11-03,14550.00,650.00,Active,****-****-6866,SG-****2194
+EMP-1411,Hakim Subramaniam,hakim.subramaniam.emp-1411@paylens-demo.my,DAT,Analytics Lead,Full-Time,2020-09-04,14800.00,300.00,Active,****-****-9798,SG-****7609
+EMP-1412,Farah Nair,farah.nair.emp-1412@paylens-demo.my,DAT,Senior Data Analyst,Full-Time,2022-08-18,7550.00,800.00,Active,****-****-9691,SG-****8780
+EMP-1413,Daniel Abdullah,daniel.abdullah.emp-1413@paylens-demo.my,DAT,Data Engineer,Full-Time,2023-08-11,8850.00,500.00,Active,****-****-7248,SG-****2857
+EMP-1414,Boon Kiat Ong,boon.kiat.ong.emp-1414@paylens-demo.my,DAT,Machine Learning Engineer,Full-Time,2020-07-29,8250.00,800.00,Active,****-****-8975,SG-****1718
+EMP-1415,Kok Wai Lee,kok.wai.lee.emp-1415@paylens-demo.my,DAT,Analytics Lead,Full-Time,2024-06-19,6300.00,300.00,Active,****-****-9736,SG-****1120
+EMP-1416,Dayang Ibrahim,dayang.ibrahim.emp-1416@paylens-demo.my,ITI,Cloud Engineer,Full-Time,2021-08-02,9050.00,500.00,Active,****-****-9810,SG-****8130
+EMP-1417,Awang Ibrahim,awang.ibrahim.emp-1417@paylens-demo.my,ITI,Systems Administrator,Contract,2022-08-16,4700.00,1200.00,On Leave,****-****-3916,SG-****5127
+EMP-1418,Daniel Ibrahim,daniel.ibrahim.emp-1418@paylens-demo.my,ITI,DevOps Engineer,Full-Time,2021-10-09,6100.00,650.00,Active,****-****-8094,SG-****6183
+EMP-1419,Muhammad Muniandy,muhammad.muniandy.emp-1419@paylens-demo.my,ITI,Systems Administrator,Full-Time,2025-10-31,8350.00,300.00,Active,****-****-6860,SG-****9238
+EMP-1420,Amir Teoh,amir.teoh.emp-1420@paylens-demo.my,ITI,DevOps Engineer,Contract,2023-03-09,5650.00,300.00,Active,****-****-7249,SG-****7473
+EMP-1421,Firdaus Rahman,firdaus.rahman.emp-1421@paylens-demo.my,ITI,Security Analyst,Full-Time,2021-12-16,8350.00,400.00,Active,****-****-5832,SG-****3360
+EMP-1422,Xin Yi Pillai,xin.yi.pillai.emp-1422@paylens-demo.my,ITI,Senior Security Analyst,Executive,2024-12-17,10900.00,400.00,Active,****-****-7456,SG-****9800
+EMP-1423,Daniel Yusof,daniel.yusof.emp-1423@paylens-demo.my,ITI,Security Analyst,Full-Time,2023-12-20,9950.00,800.00,Active,****-****-3333,SG-****3637
+EMP-1424,Nadia Ng,nadia.ng.emp-1424@paylens-demo.my,ITI,Security Analyst,Full-Time,2024-04-23,6250.00,300.00,Active,****-****-1891,SG-****9992
+EMP-1425,Shalini Chew,shalini.chew.emp-1425@paylens-demo.my,ITI,Security Analyst,Full-Time,2025-03-29,9350.00,650.00,Active,****-****-8982,SG-****6420
+EMP-1426,Jun Jie Aziz,jun.jie.aziz.emp-1426@paylens-demo.my,ITI,Network Engineer,Full-Time,2025-07-24,6150.00,650.00,Active,****-****-8960,SG-****8383
+EMP-1427,Pei Shan Fong,pei.shan.fong.emp-1427@paylens-demo.my,ITI,DevOps Engineer,Full-Time,2022-04-04,9550.00,400.00,Active,****-****-3762,SG-****1079
+EMP-1428,Zhi Hao Chong,zhi.hao.chong.emp-1428@paylens-demo.my,ITI,Cloud Engineer,Contract,2023-03-29,8200.00,1000.00,Active,****-****-6432,SG-****8863
+EMP-1429,Shalini Maniam,shalini.maniam.emp-1429@paylens-demo.my,ITI,Systems Administrator,Full-Time,2024-05-16,6650.00,300.00,Active,****-****-5597,SG-****3293
+EMP-1430,Ramesh Lee,ramesh.lee.emp-1430@paylens-demo.my,ITI,Security Analyst,Full-Time,2025-07-01,10950.00,300.00,Active,****-****-1511,SG-****7637
+EMP-1431,Taufik Koh,taufik.koh.emp-1431@paylens-demo.my,ITI,Cloud Engineer,Full-Time,2020-04-16,4650.00,650.00,Active,****-****-6993,SG-****7430
+EMP-1432,Danish Koh,danish.koh.emp-1432@paylens-demo.my,ITI,DevOps Engineer,Full-Time,2020-09-21,6550.00,1200.00,Active,****-****-6961,SG-****9227
+EMP-1433,Ahmad Chong,ahmad.chong.emp-1433@paylens-demo.my,ITI,Cloud Engineer,Contract,2020-07-30,8800.00,400.00,Active,****-****-3935,SG-****3395
+EMP-1434,Rizal Kamaruddin,rizal.kamaruddin.emp-1434@paylens-demo.my,ITI,Cloud Engineer,Part-Time,2025-08-21,2450.00,100.00,Active,****-****-1701,SG-****4387
+EMP-1435,Meera Pillai,meera.pillai.emp-1435@paylens-demo.my,ITI,Network Engineer,Full-Time,2025-11-23,11200.00,200.00,Active,****-****-2691,SG-****9542
+EMP-1436,Dayang Goh,dayang.goh.emp-1436@paylens-demo.my,ITI,Network Engineer,Contract,2022-02-13,5400.00,400.00,Active,****-****-2275,SG-****9465
+EMP-1437,Jia Hui Muniandy,jia.hui.muniandy.emp-1437@paylens-demo.my,ITI,Senior Network Engineer,Executive,2022-05-21,11850.00,1000.00,Active,****-****-8976,SG-****8898
+EMP-1438,Grace Abdullah,grace.abdullah.emp-1438@paylens-demo.my,ITI,Network Engineer,Full-Time,2023-10-06,5450.00,400.00,Active,****-****-4465,SG-****3461
+EMP-1439,Nadia Tan,nadia.tan.emp-1439@paylens-demo.my,ITI,Network Engineer,Full-Time,2023-10-05,9700.00,300.00,Active,****-****-2856,SG-****8889
+EMP-1440,Hidayah Kamaruddin,hidayah.kamaruddin.emp-1440@paylens-demo.my,ITI,Cloud Engineer,Full-Time,2026-02-03,8750.00,1000.00,Active,****-****-3639,SG-****3207
+EMP-1441,Dayang Mansor,dayang.mansor.emp-1441@paylens-demo.my,ITI,Cloud Engineer,Full-Time,2024-06-23,8650.00,200.00,Active,****-****-9464,SG-****7642
+EMP-1442,Grace Yap,grace.yap.emp-1442@paylens-demo.my,ITI,Security Analyst,Full-Time,2025-05-19,10900.00,650.00,Active,****-****-8723,SG-****8891
+EMP-1443,Syafiq Ng,syafiq.ng.emp-1443@paylens-demo.my,ITI,Network Engineer,Contract,2020-08-12,7500.00,400.00,Active,****-****-8429,SG-****2127
+EMP-1444,Danish Muniandy,danish.muniandy.emp-1444@paylens-demo.my,ITI,Security Analyst,Full-Time,2020-06-24,5200.00,500.00,Active,****-****-7877,SG-****3450
+EMP-1445,Grace Othman,grace.othman.emp-1445@paylens-demo.my,ITI,Systems Administrator,Full-Time,2020-05-20,11050.00,200.00,Active,****-****-2526,SG-****8901
+EMP-1446,Firdaus Aziz,firdaus.aziz.emp-1446@paylens-demo.my,ITI,Network Engineer,Part-Time,2021-07-03,3150.00,200.00,Active,****-****-1711,SG-****9680
+EMP-1447,Arjun Ng,arjun.ng.emp-1447@paylens-demo.my,ITI,Network Engineer,Part-Time,2025-03-31,3050.00,150.00,Active,****-****-8817,SG-****4809
+EMP-1448,Farah Teoh,farah.teoh.emp-1448@paylens-demo.my,ITI,Security Analyst,Full-Time,2024-03-22,8400.00,650.00,On Leave,****-****-9561,SG-****2930
+EMP-1449,Meera Abdullah,meera.abdullah.emp-1449@paylens-demo.my,ITI,Cloud Engineer,Full-Time,2021-10-04,5900.00,800.00,Active,****-****-7980,SG-****5155
+EMP-1450,Jia Hui Hamid,jia.hui.hamid.emp-1450@paylens-demo.my,ITI,DevOps Engineer,Full-Time,2021-11-20,7100.00,650.00,Active,****-****-8904,SG-****3928
+EMP-1451,Siew Mei Chew,siew.mei.chew.emp-1451@paylens-demo.my,HR,Compensation & Benefits Analyst,Full-Time,2022-06-25,5000.00,650.00,Active,****-****-3262,SG-****2951
+EMP-1452,Rizal Ng,rizal.ng.emp-1452@paylens-demo.my,HR,Compensation & Benefits Analyst,Full-Time,2025-03-21,7700.00,400.00,Active,****-****-6544,SG-****1852
+EMP-1453,Syafiq Muniandy,syafiq.muniandy.emp-1453@paylens-demo.my,HR,HR Manager,Executive,2024-09-17,8750.00,300.00,Active,****-****-8133,SG-****2444
+EMP-1454,Aisyah Ong,aisyah.ong.emp-1454@paylens-demo.my,HR,Compensation & Benefits Analyst,Full-Time,2022-01-12,4000.00,200.00,Active,****-****-9536,SG-****5693
+EMP-1455,Hakim Sim,hakim.sim.emp-1455@paylens-demo.my,HR,Talent Acquisition Specialist,Full-Time,2020-10-19,8150.00,400.00,Active,****-****-9489,SG-****5685
+EMP-1456,Khairul Ismail,khairul.ismail.emp-1456@paylens-demo.my,HR,HR Business Partner,Contract,2024-06-10,5600.00,500.00,Active,****-****-4919,SG-****1004
+EMP-1457,Syafiq Yusof,syafiq.yusof.emp-1457@paylens-demo.my,HR,Senior Talent Acquisition Specialist,Executive,2021-11-29,11550.00,800.00,Active,****-****-9482,SG-****1251
+EMP-1458,Rizal Ibrahim,rizal.ibrahim.emp-1458@paylens-demo.my,HR,Talent Acquisition Specialist,Part-Time,2023-03-30,2500.00,150.00,Active,****-****-8450,SG-****7618
+EMP-1459,Michelle Abdullah,michelle.abdullah.emp-1459@paylens-demo.my,HR,HR Business Partner,Full-Time,2025-07-13,5950.00,300.00,Active,****-****-2917,SG-****9409
+EMP-1460,Jia Hui Hamid,jia.hui.hamid.emp-1460@paylens-demo.my,HR,Talent Acquisition Specialist,Contract,2022-02-11,5900.00,1200.00,Active,****-****-6565,SG-****8517
+EMP-1461,Hidayah Rao,hidayah.rao.emp-1461@paylens-demo.my,HR,Talent Acquisition Specialist,Part-Time,2023-06-14,2850.00,100.00,Active,****-****-4767,SG-****6172
+EMP-1462,Kavitha Nair,kavitha.nair.emp-1462@paylens-demo.my,HR,Compensation & Benefits Analyst,Full-Time,2023-07-24,3550.00,650.00,Active,****-****-6603,SG-****2245
+EMP-1463,Daniel Lim,daniel.lim.emp-1463@paylens-demo.my,HR,Talent Acquisition Specialist,Full-Time,2024-04-17,5600.00,650.00,Active,****-****-9175,SG-****4271
+EMP-1464,Wei Ming Chong,wei.ming.chong.emp-1464@paylens-demo.my,HR,HR Business Partner,Contract,2023-07-18,4050.00,500.00,Active,****-****-3555,SG-****2747
+EMP-1465,Hafiz Yusof,hafiz.yusof.emp-1465@paylens-demo.my,HR,Compensation & Benefits Analyst,Full-Time,2020-04-09,7500.00,200.00,Active,****-****-7081,SG-****6167
+EMP-1466,Ananya Yap,ananya.yap.emp-1466@paylens-demo.my,HR,HR Manager,Contract,2021-11-18,5500.00,650.00,Active,****-****-3101,SG-****1887
+EMP-1467,Meera Gopal,meera.gopal.emp-1467@paylens-demo.my,HR,Talent Acquisition Specialist,Full-Time,2021-12-05,6750.00,800.00,Active,****-****-8490,SG-****2972
+EMP-1468,Liyana Bakar,liyana.bakar.emp-1468@paylens-demo.my,HR,HR Executive,Full-Time,2023-12-24,7650.00,200.00,Active,****-****-6331,SG-****6924
+EMP-1469,Kelvin Ong,kelvin.ong.emp-1469@paylens-demo.my,HR,HR Business Partner,Full-Time,2021-01-21,5100.00,650.00,Active,****-****-6995,SG-****4013
+EMP-1470,Ananya Gopal,ananya.gopal.emp-1470@paylens-demo.my,HR,HR Business Partner,Full-Time,2022-04-01,7700.00,800.00,Active,****-****-8384,SG-****3947
+EMP-1471,Michelle Aziz,michelle.aziz.emp-1471@paylens-demo.my,HR,HR Manager,Executive,2023-04-26,11200.00,300.00,Active,****-****-8081,SG-****7240
+EMP-1472,Khairul Zulkifli,khairul.zulkifli.emp-1472@paylens-demo.my,HR,Compensation & Benefits Analyst,Contract,2026-03-27,6750.00,1200.00,Active,****-****-3203,SG-****9470
+EMP-1473,Ramesh Subramaniam,ramesh.subramaniam.emp-1473@paylens-demo.my,HR,Talent Acquisition Specialist,Contract,2021-11-16,4500.00,200.00,Active,****-****-1983,SG-****4530
+EMP-1474,Jia Hui Kamaruddin,jia.hui.kamaruddin.emp-1474@paylens-demo.my,HR,HR Manager,Contract,2023-06-06,3450.00,800.00,Active,****-****-5222,SG-****6638
+EMP-1475,Muhammad Selvam,muhammad.selvam.emp-1475@paylens-demo.my,HR,HR Business Partner,Full-Time,2020-04-21,8700.00,500.00,Active,****-****-6818,SG-****6326
+EMP-1476,Hidayah Mansor,hidayah.mansor.emp-1476@paylens-demo.my,HR,Compensation & Benefits Analyst,Full-Time,2022-01-26,7900.00,300.00,Active,****-****-3373,SG-****3745
+EMP-1477,Dayang Krishnan,dayang.krishnan.emp-1477@paylens-demo.my,HR,HR Business Partner,Full-Time,2025-07-17,7150.00,1000.00,Active,****-****-4739,SG-****6136
+EMP-1478,Zhi Hao Teoh,zhi.hao.teoh.emp-1478@paylens-demo.my,HR,HR Business Partner,Full-Time,2023-04-20,7150.00,1000.00,Active,****-****-9535,SG-****8377
+EMP-1479,Kavitha Tan,kavitha.tan.emp-1479@paylens-demo.my,LGL,Legal Counsel,Full-Time,2023-07-10,6050.00,500.00,Active,****-****-4450,SG-****3734
+EMP-1480,Priya Othman,priya.othman.emp-1480@paylens-demo.my,LGL,Legal Counsel,Full-Time,2025-09-27,15800.00,1200.00,Archived,****-****-2702,SG-****5300
+EMP-1481,Kelvin Zulkifli,kelvin.zulkifli.emp-1481@paylens-demo.my,LGL,Risk & Governance Analyst,Full-Time,2022-11-15,15750.00,1000.00,Active,****-****-8260,SG-****3071
+EMP-1482,Zainab Bakar,zainab.bakar.emp-1482@paylens-demo.my,LGL,Senior Compliance Manager,Contract,2022-09-11,5200.00,800.00,Active,****-****-9856,SG-****5463
+EMP-1483,Daniel Maniam,daniel.maniam.emp-1483@paylens-demo.my,LGL,Senior Compliance Manager,Full-Time,2021-03-22,15950.00,400.00,Active,****-****-9576,SG-****9745
+EMP-1484,Xin Yi Nair,xin.yi.nair.emp-1484@paylens-demo.my,LGL,Senior Compliance Manager,Full-Time,2021-05-22,8250.00,300.00,Active,****-****-5256,SG-****3551
+EMP-1485,Xin Yi Abdullah,xin.yi.abdullah.emp-1485@paylens-demo.my,LGL,Legal Counsel,Full-Time,2022-06-27,14500.00,400.00,Active,****-****-9059,SG-****8816
+EMP-1486,Xin Yi Abdullah,xin.yi.abdullah.emp-1486@paylens-demo.my,LGL,Compliance Officer,Contract,2026-04-06,12200.00,500.00,Active,****-****-7745,SG-****8161
+EMP-1487,Priya Chong,priya.chong.emp-1487@paylens-demo.my,LGL,Legal Counsel,Full-Time,2022-02-06,13700.00,1000.00,Active,****-****-7917,SG-****4924
+EMP-1488,Meera Fong,meera.fong.emp-1488@paylens-demo.my,LGL,Senior Compliance Manager,Contract,2020-05-18,11150.00,650.00,Active,****-****-4080,SG-****2121
+EMP-1489,Nadia Aziz,nadia.aziz.emp-1489@paylens-demo.my,LGL,Senior Compliance Manager,Full-Time,2023-04-17,12600.00,1200.00,Active,****-****-4076,SG-****6253
+EMP-1490,Muhammad Zulkifli,muhammad.zulkifli.emp-1490@paylens-demo.my,LGL,Compliance Officer,Full-Time,2025-03-13,11500.00,400.00,Active,****-****-8183,SG-****1134
+EMP-1491,Danish Yusof,danish.yusof.emp-1491@paylens-demo.my,LGL,Senior Compliance Manager,Full-Time,2021-08-18,11100.00,800.00,Active,****-****-7084,SG-****8597
+EMP-1492,Liyana Ismail,liyana.ismail.emp-1492@paylens-demo.my,LGL,Senior Compliance Manager,Full-Time,2025-09-18,14850.00,400.00,Active,****-****-2169,SG-****9899
+EMP-1493,Vikram Lim,vikram.lim.emp-1493@paylens-demo.my,LGL,Compliance Officer,Full-Time,2026-03-15,14800.00,1000.00,Active,****-****-7304,SG-****8257
+EMP-1494,Wei Ming Ismail,wei.ming.ismail.emp-1494@paylens-demo.my,LGL,Compliance Officer,Full-Time,2020-07-01,13650.00,300.00,Active,****-****-8746,SG-****7375
+EMP-1495,Hidayah Liew,hidayah.liew.emp-1495@paylens-demo.my,LGL,Senior Compliance Manager,Part-Time,2020-07-02,3450.00,200.00,Active,****-****-5895,SG-****4255
+EMP-1496,Siew Mei Hassan,siew.mei.hassan.emp-1496@paylens-demo.my,LGL,Risk & Governance Analyst,Contract,2023-09-12,6900.00,300.00,Active,****-****-1246,SG-****3742
+EMP-1497,Mei Ling Koh,mei.ling.koh.emp-1497@paylens-demo.my,LGL,Senior Compliance Manager,Full-Time,2025-11-14,14250.00,200.00,Active,****-****-3539,SG-****7084
+EMP-1498,Taufik Yusof,taufik.yusof.emp-1498@paylens-demo.my,LGL,Compliance Officer,Full-Time,2025-09-02,11150.00,800.00,Active,****-****-9787,SG-****2759
+EMP-1499,Zainab Salleh,zainab.salleh.emp-1499@paylens-demo.my,LGL,Legal Counsel,Full-Time,2021-06-04,16300.00,800.00,Active,****-****-7189,SG-****6868
+EMP-1500,Nabila Aziz,nabila.aziz.emp-1500@paylens-demo.my,LGL,Senior Compliance Manager,Full-Time,2023-01-14,6200.00,1200.00,Active,****-****-4109,SG-****4057

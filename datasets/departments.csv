@@ -1,0 +1,11 @@
+code,name,cost_center,monthly_budget
+ENG,Engineering,CC-100,1043168.00
+OPS,Operations,CC-200,437580.00
+SLS,Sales & Business Dev,CC-300,601737.50
+CS,Customer Success,CC-400,309744.00
+FIN,Finance & Accounting,CC-500,484110.00
+MKT,Marketing,CC-600,344344.00
+DAT,Data & Analytics,CC-700,450870.00
+ITI,IT Infrastructure,CC-800,312455.00
+HR,Human Resources,CC-900,210969.50
+LGL,Legal & Compliance,CC-950,277915.00
